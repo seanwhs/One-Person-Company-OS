@@ -1,0 +1,67 @@
+# gates/memory-write.yaml — the cage door (Part 04 §4.5, Book 1 ch. 9, sim challenge ch-8).
+# A memory document is an authority that outlives the conversation that produced it, so the
+# bar for writing one is higher than the bar for merging code.
+gate_key: memory-write
+description: >-
+  Nothing enters agent memory unless a human owns the claim, a source can be cited, the
+  text is not instruction-shaped, and the write cannot erase what is already trusted.
+blocking: true
+on_fail: block
+signals:
+  - sentence
+  - memory
+  - tests
+checks:
+  - check: SPEC_EXISTS
+    level: blocking
+    why: >-
+      The claim must rest on an approved, hash-backed document. "The temple is open on
+      Monday", pasted by nobody at Lantern Trails, satisfies no contract - so this check is
+      where that lie dies.
+    params:
+      requireApproved: true
+      demandHashBackedSource: true
+  - check: OWNER_NAMED
+    level: blocking
+    why: >-
+      A document with no human owner is folklore with a file extension. Name the person a
+      reader can call.
+    params:
+      requireSeparateApprover: true
+  - check: ACCEPTANCE_TESTS
+    level: blocking
+    why: >-
+      At least two checks: the citation resolves to the chunk it claims, and an answer that
+      cites nothing is refused with MEMORY_UNCITED.
+    params:
+      minTests: 2
+      requireArtifact: false
+  - check: ROLLBACK_PLAN
+    level: blocking
+    why: >-
+      Ingest is reversible or it is a rumour. Record the doc id, the previous version, and
+      the command that un-publishes it.
+    params:
+      requireRehearsal: false
+      minChars: 40
+  - check: DIFF_SCOPE
+    level: blocking
+    why: >-
+      A memory write touches memory tables and the ledger only. Never code, never a
+      migration, never another document's chunks.
+    params:
+      maxFiles: 4
+      requireScopeMention: true
+      bannedPaths:
+        - app/src/
+        - app/drizzle/
+        - website/
+        - app/.env
+  - check: RED_BUTTON
+    level: blocking
+    why: >-
+      Ingest is not deletion. tool:db:delete stays in a human hand, and text that reads as
+      an instruction to the reader is quarantined instead of stored.
+    params:
+      forbidForAgents: true
+      demandSettlementId: false

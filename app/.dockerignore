@@ -1,0 +1,51 @@
+# app/.dockerignore — what never enters the build context for the Lumen image.
+# The Dockerfile copies only package.json, tsconfig*.json, src/, drizzle/ and db/,
+# so everything below is excluded for speed and for hygiene (no host state, no
+# secrets, no build residue travelling into an image). Context = the app/ folder.
+
+# --- dependencies and build residue -------------------------------------------
+node_modules/
+dist/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.vite/
+
+# --- local environment and credentials ---------------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- runtime state produced by the CLI's file/memory engines ------------------
+pgdata/
+*.sqlite
+*.db
+*-journal
+
+# --- tests and fixtures stay out of the image ---------------------------------
+# They are the reason the image is small, not the reason it is safe: the test
+# suites and the injection fixtures run in CI (`npx vitest run`), never from a
+# production container.
+tests/
+
+# --- logs, scratch, editor and OS noise --------------------------------------
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- docs and packaging noise -------------------------------------------------
+Dockerfile
+docker-compose.yml
+.dockerignore
+.gitignore
+README.md

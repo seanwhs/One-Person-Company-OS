@@ -1,0 +1,70 @@
+# gates/ship.yaml — the merge gate (Part 04, Book 1 ch. 6, Lab 5).
+# Nothing in this file is a request. Every check below asks for one piece of evidence and
+# fails closed when that evidence is absent, unreadable or inconsistent.
+gate_key: ship
+description: >-
+  Everything that reaches the main branch passes here: a contract exists, a human owns it,
+  its tests ran, the rollback was rehearsed, the diff stayed in scope, and no agent
+  pressed a red button.
+blocking: true
+on_fail: block
+signals:
+  - sentence
+  - tests
+  - rollback
+  - diff
+  - tools
+checks:
+  - check: SPEC_EXISTS
+    level: blocking
+    why: >-
+      A sentence that was never written down cannot be audited. The row must exist, its body
+      must match its content_hash, and it must not be expired or quarantined.
+    params:
+      requireApproved: true
+  - check: OWNER_NAMED
+    level: blocking
+    why: >-
+      One named human is answerable for the behaviour, and a different named human signed it.
+      Committees, queues and self-approval are exactly how folklore becomes policy.
+    params:
+      requireSeparateApprover: true
+  - check: ACCEPTANCE_TESTS
+    level: blocking
+    why: >-
+      The contract's own tests, actually run. Green results for unrelated tests prove
+      nothing about this sentence, so the names must match.
+    params:
+      minTests: 2
+      requireArtifact: false
+  - check: ROLLBACK_PLAN
+    level: blocking
+    why: >-
+      "Revert it" is not a plan. The steps must be written and rehearsed, because the
+      rehearsal is what makes the rollback real.
+    params:
+      requireRehearsal: true
+      minChars: 60
+  - check: DIFF_SCOPE
+    level: blocking
+    why: >-
+      The diff may touch only what the work item declared, inside what the contract covers.
+      Dependencies, migrations and secrets are never collateral damage.
+    params:
+      maxFiles: 8
+      requireScopeMention: true
+      bannedPaths:
+        - pnpm-lock.yaml
+        - package-lock.json
+        - app/drizzle/
+        - website/src/components/ui/
+        - app/.env
+        - "*.pem"
+  - check: RED_BUTTON
+    level: blocking
+    why: >-
+      send, delete and pay stay human (sent-0007). An agent role that asked for one of the
+      three keys is blocked here, whatever its grant list or its deadline says.
+    params:
+      forbidForAgents: true
+      demandSettlementId: false

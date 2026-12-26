@@ -1,0 +1,333 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Design system: "Shophouse" — cream paper, terracotta roof tiles, jade gates, ochre light.
+ * Tokens are HSL triplets so tailwind.config.mjs can wrap them in hsl(var(--x)).
+ */
+@layer base {
+  :root {
+    --background: 40 33% 96%;
+    --foreground: 215 28% 17%;
+    --card: 37 55% 91%;
+    --card-foreground: 215 28% 17%;
+    --popover: 40 33% 97%;
+    --popover-foreground: 215 28% 17%;
+    --primary: 16 64% 47%;
+    --primary-foreground: 40 33% 97%;
+    --secondary: 171 63% 26%;
+    --secondary-foreground: 40 33% 97%;
+    --success: 171 63% 26%;
+    --success-foreground: 40 33% 97%;
+    --warn: 39 65% 47%;
+    --warn-foreground: 215 28% 12%;
+    --destructive: 4 68% 45%;
+    --destructive-foreground: 40 33% 97%;
+    --muted: 37 30% 89%;
+    --muted-foreground: 215 14% 40%;
+    --accent: 39 65% 47%;
+    --accent-foreground: 215 28% 12%;
+    --border: 35 25% 78%;
+    --input: 35 25% 74%;
+    --ring: 16 64% 47%;
+    --radius: 0.75rem;
+
+    --paper: #fbf6ee;
+    --paper-deep: #f4eadb;
+    --ink: #1f2937;
+    --terracotta: #c4552b;
+    --jade: #186a5e;
+    --ochre: #c8912a;
+    --midnight: #16212e;
+    --plum: #5b3a6b;
+  }
+
+  [data-theme='dark'] {
+    --background: 212 35% 9%;
+    --foreground: 40 33% 94%;
+    --card: 212 28% 13%;
+    --card-foreground: 40 33% 94%;
+    --popover: 212 30% 12%;
+    --popover-foreground: 40 33% 94%;
+    --primary: 17 78% 62%;
+    --primary-foreground: 212 35% 9%;
+    --secondary: 170 45% 46%;
+    --secondary-foreground: 212 35% 9%;
+    --success: 170 45% 46%;
+    --success-foreground: 212 35% 9%;
+    --warn: 41 78% 58%;
+    --warn-foreground: 212 35% 9%;
+    --destructive: 6 74% 58%;
+    --destructive-foreground: 212 35% 9%;
+    --muted: 212 22% 20%;
+    --muted-foreground: 40 15% 68%;
+    --accent: 41 78% 58%;
+    --accent-foreground: 212 35% 9%;
+    --border: 212 20% 26%;
+    --input: 212 20% 32%;
+    --ring: 17 78% 62%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    background-image: radial-gradient(circle at 12% 8%, rgba(196, 85, 43, 0.07), transparent 42%),
+      radial-gradient(circle at 88% 4%, rgba(24, 106, 94, 0.08), transparent 40%), var(--tw-grain, none);
+    background-attachment: fixed;
+  }
+
+  ::selection {
+    background: rgba(200, 145, 42, 0.35);
+  }
+
+  ::-webkit-scrollbar {
+    width: 11px;
+    height: 11px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: color-mix(in oklab, var(--ink) 22%, transparent);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Paper card with a hairline of ink — the house style for every panel. */
+  .panel {
+    @apply rounded-lg border bg-card/70 shadow-paper backdrop-blur-[1px];
+  }
+
+  .panel-quiet {
+    @apply rounded-lg border border-dashed bg-card/40;
+  }
+
+  .hairline-grid {
+    background-image: linear-gradient(to right, color-mix(in oklab, var(--ink) 7%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in oklab, var(--ink) 7%, transparent) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground;
+  }
+
+  .display {
+    @apply font-display font-semibold tracking-tight;
+    font-variation-settings: 'opsz' 96;
+  }
+
+  .rule-label {
+    @apply font-mono text-[11px] font-semibold uppercase tracking-[0.14em];
+  }
+
+  /* Long-form reading surfaces (books, tutorials, docs, stories). */
+  .prose-book {
+    @apply text-[1.02rem] leading-[1.78] text-foreground/90;
+  }
+  .prose-book h1 {
+    @apply display mt-2 mb-4 text-[clamp(1.9rem,3.4vw,2.7rem)] leading-[1.1];
+  }
+  .prose-book h2 {
+    @apply display mt-10 mb-3 border-b pb-2 text-[1.4rem] text-foreground;
+  }
+  .prose-book h3 {
+    @apply display mt-7 mb-2 text-[1.12rem] text-foreground;
+  }
+  .prose-book h4 {
+    @apply mt-5 mb-1.5 font-mono text-[0.78rem] uppercase tracking-[0.14em] text-muted-foreground;
+  }
+  .prose-book p {
+    @apply my-3.5;
+  }
+  .prose-book a {
+    @apply text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary;
+  }
+  .prose-book ul {
+    @apply my-3 list-disc space-y-1.5 pl-5;
+  }
+  .prose-book ol {
+    @apply my-3 list-decimal space-y-1.5 pl-5;
+  }
+  .prose-book li > ul,
+  .prose-book li > ol {
+    @apply my-1.5;
+  }
+  .prose-book blockquote {
+    @apply my-5 border-l-[3px] border-accent bg-card/60 px-4 py-2 italic;
+  }
+  .prose-book code:not(pre code) {
+    @apply rounded bg-muted/70 px-1.5 py-0.5 font-mono text-[0.86em] text-foreground;
+  }
+  .prose-book pre {
+    @apply my-0 overflow-x-auto bg-transparent p-0 font-mono text-[0.83rem] leading-[1.62];
+  }
+  .prose-book .code-frame {
+    @apply my-5 overflow-hidden rounded-md border bg-[#101820] shadow-paper dark:bg-[#0d141b];
+  }
+  .prose-book .code-frame figcaption,
+  .prose-book .code-frame .code-head {
+    @apply flex items-center justify-between gap-3 border-b border-white/10 bg-black/25 px-3 py-1.5 font-mono text-[11px] text-white/70;
+  }
+  .prose-book table {
+    @apply my-5 w-full border-collapse overflow-hidden text-[0.92rem];
+  }
+  .prose-book thead {
+    @apply bg-muted/70;
+  }
+  .prose-book th,
+  .prose-book td {
+    @apply border px-3 py-2 text-left align-top;
+  }
+  .prose-book img {
+    @apply my-5 w-full rounded-lg border bg-card/60;
+  }
+  .prose-book hr {
+    @apply my-8 border-0 border-t border-dashed;
+  }
+
+  /* callout / listing blocks that are plain paragraphs after preprocessMarkdown */
+  .book-callout {
+    @apply my-5 rounded-md border-l-4 p-4;
+  }
+  .book-callout-note {
+    @apply bg-muted/50;
+    border-color: var(--ochre);
+  }
+  .book-callout-tip {
+    @apply bg-secondary/10;
+    border-color: var(--jade);
+  }
+  .book-callout-warning {
+    @apply bg-amber-500/10;
+    border-color: var(--ochre);
+  }
+  .book-callout-caution {
+    @apply bg-destructive/10;
+    border-color: var(--terracotta);
+  }
+  .book-callout-seal {
+    @apply bg-primary/10;
+    border-color: var(--terracotta);
+  }
+  .book-callout-lab {
+    @apply bg-secondary/10;
+    border-color: var(--jade);
+  }
+  .book-listing {
+    @apply my-5 overflow-hidden rounded-md border bg-[#101820] text-white/90 shadow-paper;
+  }
+  .book-listing pre {
+    @apply overflow-x-auto p-3.5 font-mono text-[0.82rem] leading-[1.6];
+  }
+  .book-figure {
+    @apply my-5;
+  }
+  .book-figure-caption {
+    @apply mt-1.5 text-center text-[0.82rem] italic text-muted-foreground;
+  }
+
+  /* highlight.js tokens on the dark code frame */
+  .hljs-comment,
+  .hljs-quote {
+    color: #7f8b96;
+    font-style: italic;
+  }
+  .hljs-keyword,
+  .hljs-selector-tag,
+  .hljs-literal,
+  .hljs-doctag {
+    color: #f0a868;
+  }
+  .hljs-string,
+  .hljs-regexp,
+  .hljs-addition {
+    color: #8fd6b4;
+  }
+  .hljs-number,
+  .hljs-variable,
+  .hljs-template-variable {
+    color: #d8c07d;
+  }
+  .hljs-title,
+  .hljs-section,
+  .hljs-title.function_ {
+    color: #7fc7ff;
+  }
+  .hljs-type,
+  .hljs-class .hljs-title,
+  .hljs-built_in {
+    color: #c6a8ff;
+  }
+  .hljs-attr,
+  .hljs-attribute,
+  .hljs-property {
+    color: #e8d3a0;
+  }
+  .hljs-meta,
+  .hljs-deletion {
+    color: #ff9c8a;
+  }
+  .hljs-name,
+  .hljs-selector-class,
+  .hljs-selector-id {
+    color: #8fd6b4;
+  }
+  .hljs-symbol,
+  .hljs-bullet {
+    color: #f0a868;
+  }
+  .hljs-emphasis {
+    font-style: italic;
+  }
+  .hljs-strong {
+    font-weight: 700;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: var(--tw-bg-grain, none);
+    opacity: 0.4;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .writing-vertical {
+    writing-mode: vertical-rl;
+  }
+}

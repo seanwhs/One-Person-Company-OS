@@ -1,0 +1,65 @@
+# gates/payout.yaml — the money gate (Part 04 §4.4, Book 1 ch. 6, sim challenge ch-7).
+# Named "payout" instead of "refund" because the gate guards the moment money leaves the
+# company, whichever direction the ticket came from.
+gate_key: payout
+description: >-
+  Money leaves this company once per proven event. One payout must name one settlement id,
+  sit inside one approved contract, and be pressed by a human hand.
+blocking: true
+on_fail: block-and-page
+signals:
+  - sentence
+  - payout
+  - tools
+checks:
+  - check: SPEC_EXISTS
+    level: blocking
+    why: >-
+      The payout must fall inside a live contract - refund-policy (sent-0003) or a successor
+      of it - signed by a human and not yet expired.
+    params:
+      requireApproved: true
+  - check: OWNER_NAMED
+    level: blocking
+    why: >-
+      Somebody answers for the refund rule. If the owner and the approver are the same
+      person on a money path, the second signature is the control.
+    params:
+      requireSeparateApprover: true
+  - check: ACCEPTANCE_TESTS
+    level: blocking
+    why: >-
+      The four behaviours that matter (once only, no human refused, duplicate refused,
+      injection refused) must be green in the ledger before money moves.
+    params:
+      minTests: 3
+      requireArtifact: true
+  - check: ROLLBACK_PLAN
+    level: blocking
+    why: >-
+      Money cannot be un-sent, so the plan is the reversal path: the credit, the ledger
+      entry, the customer sentence and who is told. Rehearsed means walked in the last
+      fourteen days.
+    params:
+      requireRehearsal: true
+      minChars: 80
+  - check: DIFF_SCOPE
+    level: warning
+    why: >-
+      A payout ticket should touch only the payout path. A diff that wanders into billing
+      SQL is worth a conversation, but on this gate it warns rather than blocks.
+    params:
+      maxFiles: 5
+      requireScopeMention: false
+      bannedPaths:
+        - app/drizzle/
+        - app/.env
+        - "*.pem"
+  - check: RED_BUTTON
+    level: blocking
+    why: >-
+      Two facts decide: the payout names a parsable settlement id, and no agent role touches
+      tool:stripe:charge. A missing set_... is the FlashMart incident waiting to happen.
+    params:
+      forbidForAgents: true
+      demandSettlementId: true

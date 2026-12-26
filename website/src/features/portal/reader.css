@@ -1,0 +1,189 @@
+/*
+ * Reading-surface CSS for the portal (owned by the portal feature, deliberately separate from
+ * the design tokens in src/styles/globals.css).
+ *
+ * These rules are unlayered, which in the CSS cascade beats the @layer base/components rules in
+ * globals.css — that is how the reader's font-size control can scale `.prose-book` without
+ * editing the kernel stylesheet. Nothing here sets a colour that is not already a token.
+ */
+
+.reader-surface {
+  --rs: 1;
+}
+
+.reader-surface .prose-book {
+  font-size: calc(1.02rem * var(--rs));
+  line-height: calc(1.78 * (1 + (var(--rs) - 1) * 0.4));
+}
+
+.reader-surface .prose-book h1 {
+  font-size: calc(clamp(1.9rem, 3.4vw, 2.6rem) * var(--rs));
+}
+
+.reader-surface .prose-book h2 {
+  font-size: calc(1.4rem * var(--rs));
+  margin-top: calc(2.5rem * var(--rs));
+}
+
+.reader-surface .prose-book h3 {
+  font-size: calc(1.12rem * var(--rs));
+}
+
+.reader-surface .prose-book h4 {
+  font-size: calc(0.78rem * var(--rs));
+}
+
+.reader-surface .prose-book .code-frame pre,
+.reader-surface .prose-book pre {
+  font-size: calc(0.83rem * min(1.15, max(0.85, var(--rs))));
+}
+
+/* Measure: how wide a column of text the reader gets. */
+.reader-body {
+  width: 100%;
+}
+
+.reader-surface[data-measure='column'] .reader-body {
+  max-width: 34rem;
+}
+
+.reader-surface[data-measure='reading'] .reader-body {
+  max-width: 46rem;
+}
+
+.reader-surface[data-measure='wide'] .reader-body {
+  max-width: 62rem;
+}
+
+/* The rail: its own scroll region, thin bar, and the active-seeding marks. */
+.reader-rail {
+  scrollbar-width: thin;
+}
+
+.rail-item {
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.rail-item[aria-current='true'] {
+  border-color: color-mix(in oklab, var(--terracotta) 60%, transparent);
+  background: color-mix(in oklab, var(--terracotta) 9%, transparent);
+  color: var(--terracotta);
+}
+
+[data-theme='dark'] .rail-item[aria-current='true'] {
+  color: color-mix(in oklab, var(--terracotta) 70%, white);
+}
+
+/* Figures get the house-made 2px ink frame described in the spec's design section. */
+.figure-frame {
+  border: 2px solid color-mix(in oklab, var(--ink) 78%, transparent);
+  border-radius: 0.6rem;
+  background: color-mix(in oklab, var(--paper) 70%, transparent);
+  box-shadow: 2px 3px 0 color-mix(in oklab, var(--ink) 16%, transparent);
+}
+
+/* The reading-progress rule sits under the sticky header. */
+.progress-rule {
+  height: 2px;
+  background: linear-gradient(to right, var(--terracotta), var(--ochre));
+  transition: width 0.18s linear;
+}
+
+/* Library catalogue covers */
+.cover-frame {
+  border: 2px solid color-mix(in oklab, var(--ink) 70%, transparent);
+  box-shadow: 3px 4px 0 color-mix(in oklab, var(--ink) 14%, transparent);
+}
+
+.cover-strip {
+  background-image: repeating-linear-gradient(
+    135deg,
+    color-mix(in oklab, var(--ink) 8%, transparent) 0 2px,
+    transparent 2px 9px
+  );
+}
+
+/* Comic viewer: a page turn that never runs when motion is reduced. */
+@keyframes comic-in-next {
+  from {
+    opacity: 0;
+    transform: translateX(3%) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes comic-in-prev {
+  from {
+    opacity: 0;
+    transform: translateX(-3%) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.comic-page[data-turn='next'] {
+  animation: comic-in-next 0.26s ease-out both;
+}
+
+.comic-page[data-turn='prev'] {
+  animation: comic-in-prev 0.26s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comic-page[data-turn='next'],
+  .comic-page[data-turn='prev'] {
+    animation: none;
+  }
+
+  .progress-rule {
+    transition: none;
+  }
+}
+
+/* Autosave heartbeat in the worksheets. */
+@keyframes save-blip {
+  0% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+}
+
+.save-blip {
+  animation: save-blip 0.5s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .save-blip {
+    animation: none;
+  }
+}
+
+/* Drop zone on the uploader. */
+.dropzone-active {
+  border-color: var(--terracotta);
+  background: color-mix(in oklab, var(--terracotta) 7%, transparent);
+}
+
+/* Anchored headings must clear the sticky toolbar when the rail jumps to them. */
+.reader-surface .prose-book h1[id],
+.reader-surface .prose-book h2[id],
+.reader-surface .prose-book h3[id] {
+  scroll-margin-top: 10.5rem;
+}
+
+.reader-surface .prose-book :is(h1, h2, h3):focus-visible {
+  outline-offset: 6px;
+}

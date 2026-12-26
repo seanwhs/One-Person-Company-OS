@@ -1,0 +1,84 @@
+name: Deploy portal to GitHub Pages
+
+# Builds `website/` and publishes the static result. This is the only workflow that
+# touches the `github-pages` environment; ci.yml uploads a plain artefact instead.
+#
+# Why static: the portal is a React 19 + Vite single page app on HashRouter, so no
+# rewrite rules are needed (Pages cannot provide them), and `website/public/.nojekyll`
+# is copied into `dist/` by the build so Pages serves the folders verbatim.
+#
+# Required repository setting: Settings → Pages → Build and deployment → Source:
+# "GitHub Actions". Everything else happens here.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build the portal
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: website/package-lock.json
+
+      # website/package-lock.json is committed, so this is a reproducible install.
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      # prebuild runs scripts/sync-content.mjs, which copies the books, tutorials,
+      # reference docs, catalogue JSON and artwork into public/content and public/assets
+      # and writes public/content/manifest.json. The portal only ever fetches from
+      # content/, which is what makes it work on Pages without a server.
+      - name: Build
+        run: npm run build
+
+      # base must stay relative ('./') and the HashRouter must stay, because GitHub
+      # Pages serves from a sub-path and cannot rewrite unknown paths to index.html.
+      - name: Verify the built site is self-contained
+        run: |
+          test -f dist/index.html
+          test -f dist/.nojekyll
+          test -f dist/content/manifest.json
+          grep -q "base: './'" vite.config.ts
+          grep -q "HashRouter" src/App.tsx
+
+      # The Pages action expects the site folder as `path`; it rejects the job if the
+      # artifact name is not exactly this one.
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artefact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: website/dist
+
+  deploy:
+    name: Deploy
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.outcome.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: outcome
+        uses: actions/deploy-pages@v4

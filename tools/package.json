@@ -1,0 +1,17 @@
+{
+  "name": "opc-os-tools",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Build tooling for The One-Person Company OS: .docx books, figures, catalogue, integrity checks.",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "books": "node build-books.mjs",
+    "figures": "python3 make-figures.py",
+    "catalog": "node catalog.mjs",
+    "check": "node check-seed.mjs && node check-fixture-hashes.mjs && node sync-seed-sentences.mjs --check && node check-code-sync.mjs --quiet && node catalog.mjs --check"
+  },
+  "dependencies": {
+    "docx": "^9.21.0"
+  }
+}

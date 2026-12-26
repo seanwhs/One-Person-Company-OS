@@ -1,0 +1,4360 @@
+{
+  "schema": "lumen-content-catalog@1",
+  "generated_by": "tools/catalog.mjs",
+  "generated_at": "2026-12-26T18:25:59Z",
+  "repository": "opc-os",
+  "series": "The One-Person Company OS",
+  "edition": "Draft Edition",
+  "author": "Sean Wong",
+  "author_kicker": "Enterprise Architect · AI-Native Full-Stack Developer · ACTA-Certified Technical Trainer · Singapore",
+  "product": "Lumen — the conductor console for a one-person company (app/)",
+  "sim": "Lumen Grid — the one-person-company simulator (website/src/features/sim)",
+  "portal": "Lumen Learning Portal (website/)",
+  "authority": "docs/ECOSYSTEM-SPEC.md",
+  "notes": {
+    "url_semantics": "path is the repository truth; url is the site-relative location the portal opens after website/scripts/sync-content.mjs has run (content/*, library/*, assets/*). in_library marks the records the Library shelf should seed.",
+    "reused": "assets/reused/ holds plates extracted from the author's own earlier books; Book 1 Appendix K and the workbook phase openers reproduce selected reviewed plates, so these entries carry source: \"reused\" and a licence line."
+  },
+  "legend": {
+    "kind": "book | chapter | tutorial | doc | fixture | figure | cartoon | comic | plate | video | story | app",
+    "category": "the portal shelf, always one of book | doc | comic | video | story",
+    "source": "generated (reproduced by a tool), uploaded (authored file), reused (imported from the author’s earlier titles in assets/reused/)",
+    "words": "prose words excluding code and ::: directive bodies, counted the way website/scripts/sync-content.mjs counts them",
+    "used_in": "repository files that reference the asset by name"
+  },
+  "counts": {
+    "items": 163,
+    "by_kind": {
+      "book": 2,
+      "chapter": 25,
+      "tutorial": 12,
+      "doc": 13,
+      "fixture": 6,
+      "figure": 17,
+      "cartoon": 20,
+      "comic": 5,
+      "plate": 62,
+      "app": 1
+    },
+    "by_shelf": {
+      "book": 2,
+      "doc": 57,
+      "comic": 104
+    },
+    "reused_plates": 62
+  },
+  "items": [
+    {
+      "status": "present",
+      "id": "manuscript-main",
+      "kind": "book",
+      "title": "The One-Person Company OS — Architect, Automate and Operate an AI-Native Team of One",
+      "path": "books/main-book.docx",
+      "category": "book",
+      "tags": [
+        "book",
+        "main-book",
+        "manuscript",
+        "docx"
+      ],
+      "summary": "Book 1: eighteen chapters of instruction, complete runnable code, sample data and reference tables.",
+      "source": "generated",
+      "medium": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "bytes": 7850609,
+      "sha256": "5d0aa2315f5598f71591dd4f0892615c6fa4f16c05b70cd1099b48382ab491fe",
+      "portal_integration": "reads as a download card on the Books shelf",
+      "url": "library/main-book.docx",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "main-00-front-matter",
+      "kind": "chapter",
+      "title": "How to Read This Book",
+      "path": "books/src/main-book/00-front-matter.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "This book is The One-Person Company OS — Architect, Automate and Operate an AI-Native Team of One, written for three readers who share one condition: the humans in your company are few enough to count on two hands, and the agents are not.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2271,
+      "code_lines": 0,
+      "figures": 1,
+      "listings": 0,
+      "tables": 31,
+      "minutes": 10,
+      "sha256": "ff090ec8f99a20559969361c71dd8deb38e7516e6154244698a63604e2cf0d0e",
+      "url": "content/books/main/00-front-matter.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-01-why-one-person-companies-break",
+      "kind": "chapter",
+      "title": "Chapter 1 — Why One-Person Companies Break",
+      "path": "books/src/main-book/01-why-one-person-companies-break.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Mei Tan arrived at Meridian Studio at four in the afternoon with two kopi-o kosong and one question.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2672,
+      "code_lines": 88,
+      "figures": 1,
+      "listings": 3,
+      "tables": 16,
+      "minutes": 12,
+      "sha256": "c09b7ed68d4e01cfb55f91825edd1c3f5d792702ecc21531c65d7c7d7968d852",
+      "url": "content/books/main/01-why-one-person-companies-break.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-02-the-lumen-unit-and-review-capacity",
+      "kind": "chapter",
+      "title": "Chapter 2 — The Lumen: One Unit of Work You Can Actually Verify",
+      "path": "books/src/main-book/02-the-lumen-unit-and-review-capacity.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Farah keeps the books for three shops on the same street, and every Friday she puts one sheet on the counter.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2831,
+      "code_lines": 53,
+      "figures": 3,
+      "listings": 3,
+      "tables": 32,
+      "minutes": 13,
+      "sha256": "c7396753d8321c3289e57f140f3c625b4dc96b365209cd2f4ac5366956725b47",
+      "url": "content/books/main/02-the-lumen-unit-and-review-capacity.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-03-the-ai-native-org-chart-six-roles",
+      "kind": "chapter",
+      "title": "Chapter 3 — The AI-Native Org Chart: Six Roles, One Human",
+      "path": "books/src/main-book/03-the-ai-native-org-chart-six-roles.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Priya Ong took a three-week contract at Meridian Studio in October, and on her second afternoon she asked the question every newcomer asks: “How many people are on the team?” Kai Chen said one, then corrected himself to",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2883,
+      "code_lines": 84,
+      "figures": 2,
+      "listings": 3,
+      "tables": 16,
+      "minutes": 13,
+      "sha256": "fd2d21d66917c1ff1d6fb0bf749cf76faf9d745a0830199bccc70f3c808b9aba",
+      "url": "content/books/main/03-the-ai-native-org-chart-six-roles.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-04-system-architecture-of-lumen",
+      "kind": "chapter",
+      "title": "Chapter 4 — System Architecture of Lumen",
+      "path": "books/src/main-book/04-system-architecture-of-lumen.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Weni Arifin runs her practice from Jakarta on a laptop older than her daughter, and she joined the call holding the email that started the argument.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2933,
+      "code_lines": 161,
+      "figures": 1,
+      "listings": 5,
+      "tables": 25,
+      "minutes": 13,
+      "sha256": "ee89c6cd79a0f363c17c7e02ce2f694525a1c5c2410dfe91b3477a6ef2f54f11",
+      "url": "content/books/main/04-system-architecture-of-lumen.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-05-own-the-sentence-owned-sentence-contracts",
+      "kind": "chapter",
+      "title": "Chapter 5 — Own the Sentence: The Owned Sentence Contract",
+      "path": "books/src/main-book/05-own-the-sentence-owned-sentence-contracts.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "On the twenty-first of November a visitor at Lantern Trails photographed a notice on a corridor wall, pasted the words into the itinerary tool as a helpful note, and went home.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2961,
+      "code_lines": 171,
+      "figures": 3,
+      "listings": 6,
+      "tables": 29,
+      "minutes": 13,
+      "sha256": "7b991f2fdf0b950d18b68739e28e92cfadfd0f5347695d163f6a5d94ddbd16fa",
+      "url": "content/books/main/05-own-the-sentence-owned-sentence-contracts.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-06-conduct-the-vibe-deterministic-gates",
+      "kind": "chapter",
+      "title": "Chapter 6 — Conduct the Vibe: Deterministic Gates, Not Feelings",
+      "path": "books/src/main-book/06-conduct-the-vibe-deterministic-gates.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "The demo was Tuesday and it was Thursday night.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2985,
+      "code_lines": 267,
+      "figures": 2,
+      "listings": 6,
+      "tables": 23,
+      "minutes": 14,
+      "sha256": "f90dd7326dce62a7b42ba3a041471f883ec405809d311784c3d55bfdd75d9dbb",
+      "url": "content/books/main/06-conduct-the-vibe-deterministic-gates.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-07-least-privilege-tool-registry-and-red-buttons",
+      "kind": "chapter",
+      "title": "Chapter 7 — Least Privilege: The Tool Registry and the Three Red Buttons",
+      "path": "books/src/main-book/07-least-privilege-tool-registry-and-red-buttons.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "The request arrived at 21:41 on a Wednesday, in the middle of a diff that had already gone wrong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2963,
+      "code_lines": 228,
+      "figures": 2,
+      "listings": 7,
+      "tables": 29,
+      "minutes": 13,
+      "sha256": "d2f7fd1e7b032ae06087cbeda8da88f62c301522088ee1cb811c699724020c3f",
+      "url": "content/books/main/07-least-privilege-tool-registry-and-red-buttons.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-08-remember-the-queue-idempotency-under-pressure",
+      "kind": "chapter",
+      "title": "Chapter 8 — Remember the Queue: Idempotency Under Pressure",
+      "path": "books/src/main-book/08-remember-the-queue-idempotency-under-pressure.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "At 09:12 on the worst Friday of FlashMart's year, two hundred thousand notifications were sitting in one queue and the provider was answering at 4,000 requests per minute.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2972,
+      "code_lines": 180,
+      "figures": 3,
+      "listings": 7,
+      "tables": 28,
+      "minutes": 14,
+      "sha256": "7502cec2ca11188619fb3b87fe835e73821bb5d63f55bbd159a0e7ddfed26e43",
+      "url": "content/books/main/08-remember-the-queue-idempotency-under-pressure.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-09-cage-the-memory-hashes-citations-ledger",
+      "kind": "chapter",
+      "title": "Chapter 9 — Cage the Memory: Hashes, Citations, Ledger",
+      "path": "books/src/main-book/09-cage-the-memory-hashes-citations-ledger.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Siti found the page on a Tuesday and saved it as a helpful note.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2953,
+      "code_lines": 189,
+      "figures": 3,
+      "listings": 7,
+      "tables": 24,
+      "minutes": 13,
+      "sha256": "21b2a8555c30bc1503e18ebdcc9416d88ea3d54b663c3affc9bcfe4bf02d7545",
+      "url": "content/books/main/09-cage-the-memory-hashes-citations-ledger.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-10-evals-golden-questions-and-model-drift",
+      "kind": "chapter",
+      "title": "Chapter 10 — Evals: Golden Questions and Model Drift",
+      "path": "books/src/main-book/10-evals-golden-questions-and-model-drift.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Nobody fired the model. It changed on a Thursday, quietly, in the way a supplier updates a build note nobody reads.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2640,
+      "code_lines": 105,
+      "figures": 2,
+      "listings": 5,
+      "tables": 32,
+      "minutes": 12,
+      "sha256": "3852815825ca5b47f612b703f355b04eab2cabed69ace540385be8f3d93e14f6",
+      "url": "content/books/main/10-evals-golden-questions-and-model-drift.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-11-cost-per-outcome-without-tears",
+      "kind": "chapter",
+      "title": "Chapter 11 — Cost per Outcome, Without Tears",
+      "path": "books/src/main-book/11-cost-per-outcome-without-tears.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "The printout came across on a Friday, because Farah has been bringing numbers to arguments since before any of them had a console.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2585,
+      "code_lines": 103,
+      "figures": 3,
+      "listings": 4,
+      "tables": 22,
+      "minutes": 12,
+      "sha256": "9a1c5ced2d884c72b9b08cf2075a28f78637b04afdcd72e108ea0be23cb9c0b9",
+      "url": "content/books/main/11-cost-per-outcome-without-tears.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-12-security-threat-model-for-agentic-systems",
+      "kind": "chapter",
+      "title": "Chapter 12 — Security: A Threat Model for Agentic Systems",
+      "path": "books/src/main-book/12-security-threat-model-for-agentic-systems.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "The drill ran at ten on a Thursday morning, which is how Rizal liked them, because a system that only passes a security test at midnight is passing a test about fatigue.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2773,
+      "code_lines": 104,
+      "figures": 2,
+      "listings": 4,
+      "tables": 27,
+      "minutes": 13,
+      "sha256": "83247f10f11a1da340188838e229872f26ca62a8203c1c7176d05988612b2af5",
+      "url": "content/books/main/12-security-threat-model-for-agentic-systems.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-13-incident-response-and-the-friday-rehearsal",
+      "kind": "chapter",
+      "title": "Chapter 13 — Incident Response and the Friday Rehearsal",
+      "path": "books/src/main-book/13-incident-response-and-the-friday-rehearsal.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Mei Tan put a flyer on the wall of Meridian Studio: Friday, 16:00.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2489,
+      "code_lines": 137,
+      "figures": 3,
+      "listings": 5,
+      "tables": 21,
+      "minutes": 11,
+      "sha256": "d181439401b658b617446732eba0c404cd4498b4b3ac422b7d2efcbde4e2b895",
+      "url": "content/books/main/13-incident-response-and-the-friday-rehearsal.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-14-the-micro-team-when-to-hire-and-when-not-to",
+      "kind": "chapter",
+      "title": "Chapter 14 — The Micro-Team: When to Hire, and When Not To",
+      "path": "books/src/main-book/14-the-micro-team-when-to-hire-and-when-not-to.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "The backlog had a shape Kai Chen recognised: forty-two items, three clients, one reviewer.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2363,
+      "code_lines": 112,
+      "figures": 5,
+      "listings": 4,
+      "tables": 14,
+      "minutes": 11,
+      "sha256": "9398b0c966a33c4bb9efd06f2973a25b3e0ac38eeb97dec20216c0bd6ef7bfb2",
+      "url": "content/books/main/14-the-micro-team-when-to-hire-and-when-not-to.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-15-observability-evidence-and-passing-an-audit",
+      "kind": "chapter",
+      "title": "Chapter 15 — Observability, Evidence, and Passing an Audit",
+      "path": "books/src/main-book/15-observability-evidence-and-passing-an-audit.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Vera Lin arrived at eleven with a backpack and no agenda, which Kai Chen misread as friendliness.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2456,
+      "code_lines": 179,
+      "figures": 2,
+      "listings": 6,
+      "tables": 40,
+      "minutes": 11,
+      "sha256": "4b423185d24c49d89ada0ed4810ffaad7d4b9a506cff349ee3abc47c491d1082",
+      "url": "content/books/main/15-observability-evidence-and-passing-an-audit.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-16-the-90-day-conductor-plan",
+      "kind": "chapter",
+      "title": "Chapter 16 — The 90-Day Conductor Plan",
+      "path": "books/src/main-book/16-the-90-day-conductor-plan.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Ninety days ago the shophouse had a ladder and no rails.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2423,
+      "code_lines": 87,
+      "figures": 5,
+      "listings": 3,
+      "tables": 26,
+      "minutes": 11,
+      "sha256": "dd3a294225c2fba784536e6092a52c9c7e34c4055e37d6114d1b0ff26588c49d",
+      "url": "content/books/main/16-the-90-day-conductor-plan.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "main-17-appendices",
+      "kind": "chapter",
+      "title": "Appendix A — Glossary",
+      "path": "books/src/main-book/17-appendices.md",
+      "category": "doc",
+      "tags": [
+        "main-book",
+        "chapter",
+        "main"
+      ],
+      "summary": "Every defined term in one place, alphabetically, with the definition this book actually uses.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 5890,
+      "code_lines": 248,
+      "figures": 7,
+      "listings": 5,
+      "tables": 217,
+      "minutes": 27,
+      "sha256": "fab074a1f8466cea134d31f81384414fea53d64deae560a8065d8af9c5eb332c",
+      "url": "content/books/main/17-appendices.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "manuscript-workbook",
+      "kind": "book",
+      "title": "The One-Person Company OS Companion Workbook — Labs, Worksheets, Debugging Drills and Complete Answer Keys",
+      "path": "books/companion-workbook.docx",
+      "category": "book",
+      "tags": [
+        "book",
+        "workbook",
+        "manuscript",
+        "docx"
+      ],
+      "summary": "Book 2: sixteen labs in five phases with rubrics, plus worked answer keys for all of them.",
+      "source": "generated",
+      "medium": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "bytes": 3945620,
+      "sha256": "091a2046f97a6795ffde99caf11c2630d00baa42facd630ef7af9e7e25f42d81",
+      "portal_integration": "reads as a download card on the Books shelf",
+      "url": "library/companion-workbook.docx",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "workbook-00-front-matter",
+      "kind": "chapter",
+      "title": "How to Use This Workbook",
+      "path": "books/src/workbook/00-front-matter.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "This is the bench next to the book. Book 1 — The One-Person Company OS — Architect, Automate and Operate an AI-Native Team of One — explains why one-person companies break and what the six practices do about it.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2168,
+      "code_lines": 0,
+      "figures": 1,
+      "listings": 0,
+      "tables": 39,
+      "minutes": 10,
+      "sha256": "da33fc6796b7622e81b0b1e979ebc689f568002a87e08feeab12e107e17ac254",
+      "url": "content/books/workbook/00-front-matter.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "workbook-01-phase-foundation",
+      "kind": "chapter",
+      "title": "Phase 1 — Foundation: Measure, Build, Map",
+      "path": "books/src/workbook/01-phase-foundation.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "Four labs before any policy. Lab 0 prices your attention, Lab 1 proves the environment tells the truth, Lab 2 makes you own the schema with your hands, Lab 3 draws the machine you have been using blind.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 4023,
+      "code_lines": 161,
+      "figures": 3,
+      "listings": 11,
+      "tables": 62,
+      "minutes": 18,
+      "sha256": "bb1fcee1340c1adb215303d6e06822b5ab249f974cc698dbd3004cfdd4202904",
+      "url": "content/books/workbook/01-phase-foundation.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "workbook-02-phase-contracts",
+      "kind": "chapter",
+      "title": "Phase 2 — Contracts and Gates",
+      "path": "books/src/workbook/02-phase-contracts.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "Three labs that turn judgement into artefacts.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3362,
+      "code_lines": 173,
+      "figures": 4,
+      "listings": 13,
+      "tables": 49,
+      "minutes": 15,
+      "sha256": "a6cd1293402cb558485770e3d75c022f5069ed1fdc20edb59a1b49cd8d611228",
+      "url": "content/books/workbook/02-phase-contracts.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "workbook-03-phase-runtime",
+      "kind": "chapter",
+      "title": "Phase 3 — Runtime: Queues, Pressure, Cages",
+      "path": "books/src/workbook/03-phase-runtime.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "The three labs where the system earns its keep under load.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3159,
+      "code_lines": 89,
+      "figures": 4,
+      "listings": 9,
+      "tables": 44,
+      "minutes": 14,
+      "sha256": "156c6fa8b8a8bb07499ca8f309114d56998c323e567a85a4c8b1602ca57de3ef",
+      "url": "content/books/workbook/03-phase-runtime.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "workbook-04-phase-economics",
+      "kind": "chapter",
+      "title": "Phase 4 — Economics: Evidence, Behaviour, Money",
+      "path": "books/src/workbook/04-phase-economics.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "Lab 10 makes history tamper-evident; Lab 11 makes behaviour measurable before it ships; Lab 12 makes the week's money honest and your day's lumens real.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3236,
+      "code_lines": 157,
+      "figures": 5,
+      "listings": 11,
+      "tables": 60,
+      "minutes": 15,
+      "sha256": "bb15e9af87f77b1c9f90a9a4bfb07cf2b4a095f11125bc3c3ea885e43beaf63e",
+      "url": "content/books/workbook/04-phase-economics.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "workbook-05-phase-growth",
+      "kind": "chapter",
+      "title": "Phase 5 — Growth: Bridge, Audit, Graduation",
+      "path": "books/src/workbook/05-phase-growth.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "The last three labs stop practising on the machine and start practising on the world around it.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 4363,
+      "code_lines": 107,
+      "figures": 5,
+      "listings": 10,
+      "tables": 60,
+      "minutes": 20,
+      "sha256": "8ea84107e67bbcb5130e735ab50de586e7b0cbd4b3140dbb9f0e674f74e71efe",
+      "url": "content/books/workbook/05-phase-growth.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "workbook-06-answer-keys",
+      "kind": "chapter",
+      "title": "Answer Keys — Every Lab, Worked",
+      "path": "books/src/workbook/06-answer-keys.md",
+      "category": "doc",
+      "tags": [
+        "workbook",
+        "chapter",
+        "workbook"
+      ],
+      "summary": "Sixteen keys, one standard: every value below was produced by running this repository — the fixtures, db/seed.sql, the CLI against a file tray, or the module scripts the labs ask you to save.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 6144,
+      "code_lines": 144,
+      "figures": 0,
+      "listings": 10,
+      "tables": 185,
+      "minutes": 28,
+      "sha256": "86750330f87a9872ac17c3d6126b5d7751e6a1fea49b17ec292b7dbadfb6e78e",
+      "url": "content/books/workbook/06-answer-keys.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-00",
+      "kind": "tutorial",
+      "title": "Part 00 — Introduction: Your Company, Drawn Before It Is Built",
+      "path": "tutorials/part-00-introduction.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-00"
+      ],
+      "summary": "Status: Completed [Part 00] | Active: [Part 00] | Next: [Part 01] Book anchor: Part 00 of The One-Person Company OS builds Chapters 1 and 4 of Book 1 (Why One-Person Companies Break and System Architecture of Lumen) and Labs 0 and 3 of Book 2 (the baseline audit and the architecture read-through).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 4535,
+      "code_lines": 30,
+      "minutes": 24,
+      "status_banner": "Status: Completed [Part 00] | Active: [Part 00] | Next: [Part 01]",
+      "steps": 4,
+      "sha256": "d554d082641ff47514a59614e56c763d20fe05e299a2b7a4cff5a03746a20271",
+      "url": "content/tutorials/part-00-introduction.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-01",
+      "kind": "tutorial",
+      "title": "Part 01 — Scaffold the App, Load the Environment, Put Postgres in a Box",
+      "path": "tutorials/part-01-scaffold-and-docker.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-01"
+      ],
+      "summary": "Status: Completed [Part 00] | Active: [Part 01] | Next: [Part 02] Book anchor: Part 01 of The One-Person Company OS builds Chapter 2 (The Lumen Unit and Review Capacity) and Chapter 3 (The AI-Native Org Chart — Six Roles) of Book 1, and Labs 1 and 2 of Book 2.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3390,
+      "code_lines": 70,
+      "minutes": 19,
+      "status_banner": "Status: Completed [Part 00] | Active: [Part 01] | Next: [Part 02]",
+      "steps": 6,
+      "sha256": "1c4a3f417b86c80f343fc90702e77a02eeda5ab52763f5811f4923310ea75367",
+      "url": "content/tutorials/part-01-scaffold-and-docker.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-02",
+      "kind": "tutorial",
+      "title": "Part 02 — Twenty-One Tables, Five Honest Migrations, the Canonical Seed, and `lumen db`",
+      "path": "tutorials/part-02-schema-and-migrations.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-02"
+      ],
+      "summary": "Status: Completed [Part 01] | Active: [Part 02] | Next: [Part 03] Book anchor: Part 02 of The One-Person Company OS builds Chapter 4 (System Architecture of Lumen) of Book 1 and Lab 3 of Book 2 — the architecture becomes DDL here.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3609,
+      "code_lines": 96,
+      "minutes": 20,
+      "status_banner": "Status: Completed [Part 01] | Active: [Part 02] | Next: [Part 03]",
+      "steps": 4,
+      "sha256": "87c96b0e254f787e02baeaadcae916737dc7d86be24ce22e2675d4322ad33b2f",
+      "url": "content/tutorials/part-02-schema-and-migrations.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-03",
+      "kind": "tutorial",
+      "title": "Part 03 — Owned Sentence Contracts: Give Every Instruction an Owner, a Scope, an Expiry and a Hash",
+      "path": "tutorials/part-03-owned-sentence-contracts.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-03"
+      ],
+      "summary": "Status: Completed [Part 02] | Active: [Part 03] | Next: [Part 04] Book anchor: Part 03 of The One-Person Company OS builds Chapter 5 (The Sentence Nobody Owned — the Owned Sentence Contract, books/src/main-book/05-own-the-sentence-owned-sentence-contracts.md) of Book 1 and Lab 4 of Book 2 (Gate the sentence).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 7530,
+      "code_lines": 78,
+      "minutes": 40,
+      "status_banner": "Status: Completed [Part 02] | Active: [Part 03] | Next: [Part 04]",
+      "steps": 6,
+      "sha256": "9a7bfd42d2c32977f1367d9116dc03151e82d9a3e69746143ea4f9aa45b84b99",
+      "url": "content/tutorials/part-03-owned-sentence-contracts.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-04",
+      "kind": "tutorial",
+      "title": "Part 04 — Deterministic Gates: The Turnstile That Never Asks How You're Feeling",
+      "path": "tutorials/part-04-deterministic-gates.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-04"
+      ],
+      "summary": "Status: Completed [Part 03] | Active: [Part 04] | Next: [Part 05] Book anchor: Part 04 of The One-Person Company OS builds Chapter 6 (Conduct the Vibe — Deterministic Gates, books/src/main-book/06-conduct-the-vibe-deterministic-gates.md) of Book 1 and Lab 5 of Book 2 (Pass the gate).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 6867,
+      "code_lines": 66,
+      "minutes": 36,
+      "status_banner": "Status: Completed [Part 03] | Active: [Part 04] | Next: [Part 05]",
+      "steps": 6,
+      "sha256": "63263899cd2617b1f2bf49defbefdda93aa3084fc79b0aed61664c142aec4029",
+      "url": "content/tutorials/part-04-deterministic-gates.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-05",
+      "kind": "tutorial",
+      "title": "Part 05 — The Agent Bench and the Tool Registry: Six Seats, Short Ropes, Three Buttons Nobody Gets",
+      "path": "tutorials/part-05-agent-bench-and-tool-registry.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-05"
+      ],
+      "summary": "Status: Completed [Part 04] | Active: [Part 05] | Next: [Part 06] Book anchor: Part 05 of The One-Person Company OS builds Chapter 7 (Least Privilege — the Tool Registry and the Red Buttons, books/src/main-book/07-least-privilege-tool-registry-and-red-buttons.md) of Book 1 and Lab 6 of Book 2 (Deny the red button).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 7088,
+      "code_lines": 66,
+      "minutes": 37,
+      "status_banner": "Status: Completed [Part 04] | Active: [Part 05] | Next: [Part 06]",
+      "steps": 6,
+      "sha256": "26f9f3d2cb44244f2ec132159b64d56990b782469e2cec4a83c4d4541be08ede",
+      "url": "content/tutorials/part-05-agent-bench-and-tool-registry.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-06",
+      "kind": "tutorial",
+      "title": "Part 06 — Remember the Queue: Idempotency, Breaker, Dead-Letter",
+      "path": "tutorials/part-06-queue-idempotency-breaker-deadletter.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-06"
+      ],
+      "summary": "Status: Completed [Part 05] | Active: [Part 06] | Next: [Part 07] Book anchor: Part 06 of The One-Person Company OS builds Chapter 8 of Book 1 (Remember the Queue — Idempotency Under Pressure, books/src/main-book/08-remember-the-queue-idempotency-under-pressure.md) and Lab 7 of Book 2 (Survive the flash sale).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 8056,
+      "code_lines": 114,
+      "minutes": 43,
+      "status_banner": "Status: Completed [Part 05] | Active: [Part 06] | Next: [Part 07]",
+      "steps": 7,
+      "sha256": "b9bbd9a0dbbce032b52f7f072969febb96dfe747c8458834860f17566b22daec",
+      "url": "content/tutorials/part-06-queue-idempotency-breaker-deadletter.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-07",
+      "kind": "tutorial",
+      "title": "Part 07 — Caged Memory and the Hash Ledger",
+      "path": "tutorials/part-07-caged-memory-hash-ledger.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-07"
+      ],
+      "summary": "Status: Completed [Part 06] | Active: [Part 07] | Next: [Part 08] Book anchor: Part 07 of The One-Person Company OS builds Chapter 9 of Book 1 (Cage the Memory — Hashes, Citations, Ledger, books/src/main-book/09-cage-the-memory-hashes-citations-ledger.md) and Lab 8 of Book 2 (Catch the fake citation).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 7945,
+      "code_lines": 126,
+      "minutes": 43,
+      "status_banner": "Status: Completed [Part 06] | Active: [Part 07] | Next: [Part 08]",
+      "steps": 7,
+      "sha256": "43b229284222ce755186676f95892fab22f6699ed2e0bb3e94c9b5f4aa69d62b",
+      "url": "content/tutorials/part-07-caged-memory-hash-ledger.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-08",
+      "kind": "tutorial",
+      "title": "Part 08 — Evals, Cost, and the Observability That Proves It",
+      "path": "tutorials/part-08-evals-cost-observability.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-08"
+      ],
+      "summary": "Status: Completed [Part 07] | Active: [Part 08] | Next: [Part 09] Book anchor: Part 08 builds Book 1 ch.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 4283,
+      "code_lines": 86,
+      "minutes": 23,
+      "status_banner": "Status: Completed [Part 07] | Active: [Part 08] | Next: [Part 09]",
+      "steps": 8,
+      "sha256": "be2a554ce1a0687748bad8dcee1b8d87b720b5c82142b03b49205443081db7ee",
+      "url": "content/tutorials/part-08-evals-cost-observability.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-09",
+      "kind": "tutorial",
+      "title": "Part 09 — Security Hardening: Teaching the System to Doubt",
+      "path": "tutorials/part-09-security-hardening-prompt-injection.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-09"
+      ],
+      "summary": "Status: Completed [Part 08] | Active: [Part 09] | Next: [Part 10] Book anchor: Part 09 builds Book 1 ch.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 5425,
+      "code_lines": 66,
+      "minutes": 29,
+      "status_banner": "Status: Completed [Part 08] | Active: [Part 09] | Next: [Part 10]",
+      "steps": 8,
+      "sha256": "7cf76d6c640ce9e151919956a13214e7dde5cb71632db765d24655a17f27e643",
+      "url": "content/tutorials/part-09-security-hardening-prompt-injection.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-10",
+      "kind": "tutorial",
+      "title": "Part 10 — The API Console and the Bridge to the Portal",
+      "path": "tutorials/part-10-api-console-website-bridge.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-10"
+      ],
+      "summary": "Status: Completed [Part 09] | Active: [Part 10] | Next: [Part 11] Book anchor: Part 10 builds Book 1 ch.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3576,
+      "code_lines": 78,
+      "minutes": 20,
+      "status_banner": "Status: Completed [Part 09] | Active: [Part 10] | Next: [Part 11]",
+      "steps": 6,
+      "sha256": "937d2ed1154f9e56b8220c528b9c7c50cb187f84441ce106487d20bf5ff11ec0",
+      "url": "content/tutorials/part-10-api-console-website-bridge.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "tutorial-part-11",
+      "kind": "tutorial",
+      "title": "Part 11 — Ship It, Operate It, Graduate",
+      "path": "tutorials/part-11-ship-operate-graduate.md",
+      "category": "doc",
+      "tags": [
+        "build-series",
+        "tutorial",
+        "part-11"
+      ],
+      "summary": "Status: Completed [Part 10] | Active: [Part 11] | Next: none — you ship Book anchor: Part 11 builds Book 1 ch.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 1684,
+      "code_lines": 20,
+      "minutes": 9,
+      "status_banner": "Status: Completed [Part 10] | Active: [Part 11] | Next: none — you ship",
+      "steps": 3,
+      "sha256": "97422fc46184a6cb0bc3c1c9999f034580c9ad8ac85af85bf4a4520b309bba2d",
+      "url": "content/tutorials/part-11-ship-operate-graduate.md",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "doc-architecture",
+      "kind": "doc",
+      "title": "Architecture — Lumen, the conductor console for a one-person company",
+      "path": "docs/ARCHITECTURE.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "architecture"
+      ],
+      "summary": "Part of The One-Person Company OS (Draft Edition) by Sean Wong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 5048,
+      "minutes": 25,
+      "sha256": "90606b924a6ead4bf2409861dd4c954361bbe6dd93cb8714e7dc01489275e0da",
+      "url": "content/docs/ARCHITECTURE.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "doc-data",
+      "kind": "doc",
+      "title": "Data dictionary — `data/`, the seed, and the runtime files",
+      "path": "docs/DATA.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "data"
+      ],
+      "summary": "Part of The One-Person Company OS (Draft Edition) by Sean Wong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3696,
+      "minutes": 18,
+      "sha256": "0b57210c9a2ad9c3c6f54b3807149ac1a733125e2bef356802dff0a03a3322a2",
+      "url": "content/docs/DATA.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "doc-decisions",
+      "kind": "doc",
+      "title": "Architecture decision records — ADR-001 … ADR-012",
+      "path": "docs/DECISIONS.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "decisions"
+      ],
+      "summary": "Part of The One-Person Company OS (Draft Edition) by Sean Wong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 5202,
+      "minutes": 26,
+      "sha256": "c8ffe57eeff2e6daebb254eb60cd118daad42aea354551ccd3d0be896d37d008",
+      "url": "content/docs/DECISIONS.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "doc-ecosystem-spec",
+      "kind": "doc",
+      "title": "ECOSYSTEM SPEC — The One-Person Company OS",
+      "path": "docs/ECOSYSTEM-SPEC.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "ecosystem-spec"
+      ],
+      "summary": "--- Tagline for Book 1 cover: One person.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 4455,
+      "minutes": 22,
+      "sha256": "bbb408042917c174d336c604d40b98ac19fdd3be20423d564581dd6438e3421b",
+      "url": "content/docs/ECOSYSTEM-SPEC.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "doc-glossary",
+      "kind": "doc",
+      "title": "Glossary",
+      "path": "docs/GLOSSARY.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "glossary"
+      ],
+      "summary": "Part of The One-Person Company OS (Draft Edition) by Sean Wong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2870,
+      "minutes": 14,
+      "sha256": "fd923ae0903b7121d639e3d19f92a5c29af70f7d25d1f6346af5f15bcb325d52",
+      "url": "content/docs/GLOSSARY.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "doc-runbook",
+      "kind": "doc",
+      "title": "RUNBOOK — the conductor's rhythm",
+      "path": "docs/RUNBOOK.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "runbook"
+      ],
+      "summary": "Part of The One-Person Company OS (Draft Edition) by Sean Wong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3383,
+      "minutes": 17,
+      "sha256": "dd4eeed7fda528568c5da57af7f45cd9d03a0f343284554863cda1587adb3872",
+      "url": "content/docs/RUNBOOK.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "doc-security",
+      "kind": "doc",
+      "title": "Security — the threat model and the prompt-injection defence",
+      "path": "docs/SECURITY.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "security"
+      ],
+      "summary": "Part of The One-Person Company OS (Draft Edition) by Sean Wong.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 6010,
+      "minutes": 30,
+      "sha256": "51c51042eb6b2ad502d46a975d8584c0717bc63203b84f11f73b0cafe319ac7c",
+      "url": "content/docs/SECURITY.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "readme-readme-md",
+      "kind": "doc",
+      "title": "The One-Person Company OS",
+      "path": "README.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "entrypoint"
+      ],
+      "summary": "The ecosystem kit for running a company of one with AI staff you can actually audit.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 2533,
+      "minutes": 13,
+      "sha256": "1dd4bfff94c8acdf6e7e5cd26f4824dff8a262445d66e97a0c0c1b1681e77489",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "readme-contributing-md",
+      "kind": "doc",
+      "title": "Contributing",
+      "path": "CONTRIBUTING.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "entrypoint"
+      ],
+      "summary": "The One-Person Company OS (Draft Edition) is a kit with four deliverables that have to agree with each other.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 1865,
+      "minutes": 9,
+      "sha256": "c78e036f9affcc853cf1cd92ed36f80e6880309ac7df99d4b4f2ea67c81ef2b2",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "readme-app-readme-md",
+      "kind": "doc",
+      "title": "Lumen — the reference implementation",
+      "path": "app/README.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "entrypoint"
+      ],
+      "summary": "Lumen is the conductor console for a one-person company: the product you build while reading complete and runnable; the tutorial series builds it step by step ([Part 00 — Introduction](../tutorials/part-00-introduction.m",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 494,
+      "minutes": 2,
+      "sha256": "04c737fd5819de2afaadb362dfc77965e7740af654a7f865e0e67de36fd3b7a2",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "readme-assets-readme-md",
+      "kind": "doc",
+      "title": "Artwork",
+      "path": "assets/README.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "entrypoint"
+      ],
+      "summary": "Two kinds of art ship in this directory, and the difference matters when you cite it.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 1943,
+      "minutes": 10,
+      "sha256": "fefcd8027c3885c73d5992e95e8f5aae25ad49f0cae8b3e98e24b797801ad83e",
+      "url": "assets/README.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "readme-books-figures-index-md",
+      "kind": "doc",
+      "title": "Figures index — The One-Person Company OS",
+      "path": "books/figures-index.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "entrypoint"
+      ],
+      "summary": "Generated by tools/build-books.mjs. Refs match the numbers printed in the .docx.",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 3629,
+      "minutes": 18,
+      "sha256": "b58861fb1911c9fce060c1a4aff2d254669a8a629de82ae98dd11dacf034f1a4",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "readme-tutorials-readme-md",
+      "kind": "doc",
+      "title": "The One-Person Company OS — Tutorial Series",
+      "path": "tutorials/README.md",
+      "category": "doc",
+      "tags": [
+        "reference",
+        "entrypoint"
+      ],
+      "summary": "The series builds Lumen — the conductor console for a one-person company — as the reference implementation of the book The One-Person Company OS — Architect, Automate and Operate an AI-Native Team of One (Sean Wong, Draft Edition).",
+      "source": "uploaded",
+      "medium": "text/markdown",
+      "words": 1593,
+      "minutes": 8,
+      "sha256": "6c4334e924a4c2b13e153f66e98553116bb5492da0bcd76a7365517c4034fdf9",
+      "url": "content/tutorials/README.md",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "fixture-golden-questions",
+      "kind": "fixture",
+      "title": "Golden Questions fixture",
+      "path": "data/fixtures/golden-questions.json",
+      "category": "doc",
+      "tags": [
+        "fixture",
+        "sample-data",
+        "machine-readable"
+      ],
+      "summary": "Sample fixture with 11 top-level records (sample data invented for this kit).",
+      "source": "uploaded",
+      "medium": "application/json",
+      "bytes": 34079,
+      "rows": 11,
+      "sha256": "df6f500f49f722bd89515baec019901b109a50d7362c56697b40c12d267b9e4d",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "fixture-roles",
+      "kind": "fixture",
+      "title": "Roles fixture",
+      "path": "data/fixtures/roles.json",
+      "category": "doc",
+      "tags": [
+        "fixture",
+        "sample-data",
+        "machine-readable"
+      ],
+      "summary": "Sample fixture with 3 top-level records (sample data invented for this kit).",
+      "source": "uploaded",
+      "medium": "application/json",
+      "bytes": 1976,
+      "rows": 3,
+      "sha256": "7ee2934579b5f4215dbadde8862ce1eae45e88d2f3c4797e122992ebee2005c9",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "fixture-sentences",
+      "kind": "fixture",
+      "title": "Sentences fixture",
+      "path": "data/fixtures/sentences.json",
+      "category": "doc",
+      "tags": [
+        "fixture",
+        "sample-data",
+        "machine-readable"
+      ],
+      "summary": "Sample fixture with 2 top-level records (sample data invented for this kit).",
+      "source": "uploaded",
+      "medium": "application/json",
+      "bytes": 9058,
+      "rows": 2,
+      "sha256": "8fea249b113732c3de55f75361d3bf4f57acd5e28150e16bf58cfac13e8da086",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "fixture-tool-registry",
+      "kind": "fixture",
+      "title": "Tool Registry fixture",
+      "path": "data/fixtures/tool-registry.json",
+      "category": "doc",
+      "tags": [
+        "fixture",
+        "sample-data",
+        "machine-readable"
+      ],
+      "summary": "Sample fixture with 3 top-level records (sample data invented for this kit).",
+      "source": "uploaded",
+      "medium": "application/json",
+      "bytes": 1946,
+      "rows": 3,
+      "sha256": "37beccbd439b09fe041133dd29026c88b0da78e4db39f4f5b2c19ff6522888ef",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "fixture-work-items",
+      "kind": "fixture",
+      "title": "Work Items fixture",
+      "path": "data/fixtures/work-items.json",
+      "category": "doc",
+      "tags": [
+        "fixture",
+        "sample-data",
+        "machine-readable"
+      ],
+      "summary": "Sample fixture with 2 top-level records (sample data invented for this kit).",
+      "source": "uploaded",
+      "medium": "application/json",
+      "bytes": 4605,
+      "rows": 2,
+      "sha256": "68545f69686e57ceed3e1a4ac40b5e9a7f3e0a7871f10f8a9cdabe85a8703de8",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "sample-hawker-orders",
+      "kind": "fixture",
+      "title": "Data/Samples/Hawker Orders sample set",
+      "path": "data/samples/hawker-orders.csv",
+      "category": "doc",
+      "tags": [
+        "fixture",
+        "sample-data",
+        "csv"
+      ],
+      "summary": "CSV sample with 40 rows and columns: ticket,time,dish,minutes_to_ready,status\r",
+      "source": "uploaded",
+      "medium": "text/csv",
+      "rows": 40,
+      "sha256": "bc532a82e0720486e9ad9c9b6acbad26b7f83260024554543640712bcd5bf4d6",
+      "in_library": false
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-01-four-questions",
+      "kind": "figure",
+      "title": "Figure Four Questions",
+      "path": "assets/figures/fig-01-four-questions.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The four-question loop: what, why, when, how, and the cost of skipping one.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 108661,
+      "sha256": "15cb5c4a63fcb0c985356a52484f642695e5290e2ef3bb33922813be159f816e",
+      "used_in": [
+        "main/00-front-matter.md",
+        "main/01-why-one-person-companies-break.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/pages/AboutPage.tsx"
+      ],
+      "url": "assets/figures/fig-01-four-questions.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-02-lumen-pyramid",
+      "kind": "figure",
+      "title": "Figure Lumen Pyramid",
+      "path": "assets/figures/fig-02-lumen-pyramid.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Where the twelve lumens of a day go, from skim-and-trust up to red-button decisions.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 111353,
+      "sha256": "80f0970366cf68b681c6d9424805158e7ce480c30085dfe8d6bc2804c14eafba",
+      "used_in": [
+        "main/02-the-lumen-unit-and-review-capacity.md",
+        "workbook/01-phase-foundation.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-02-lumen-pyramid.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-03-role-permission-matrix",
+      "kind": "figure",
+      "title": "Figure Role Permission Matrix",
+      "path": "assets/figures/fig-03-role-permission-matrix.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Six roles crossed against the tool registry, with the red-button column refused for everyone.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 129662,
+      "sha256": "712ad1b87613c7784725dd942608b956b9b0d9cc547a4662e07f9d8a01fa6409",
+      "used_in": [
+        "main/03-the-ai-native-org-chart-six-roles.md",
+        "main/07-least-privilege-tool-registry-and-red-buttons.md",
+        "workbook/02-phase-contracts.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-03-role-permission-matrix.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-04-system-architecture",
+      "kind": "figure",
+      "title": "Figure System Architecture",
+      "path": "assets/figures/fig-04-system-architecture.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The whole Lumen control plane: portal, API, service layer, gate engine, queue, Postgres, one human.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 164571,
+      "sha256": "5cbdfd6eb2cf039c033316e441f66e5cea0e39c32f822f6e0c2ce96f075dc89b",
+      "used_in": [
+        "main/04-system-architecture-of-lumen.md",
+        "workbook/01-phase-foundation.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/pages/HomePage.tsx"
+      ],
+      "url": "assets/figures/fig-04-system-architecture.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-05-sentence-lifecycle",
+      "kind": "figure",
+      "title": "Figure Sentence Lifecycle",
+      "path": "assets/figures/fig-05-sentence-lifecycle.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "An owned sentence moving from draft to approved to shipped, or to expired and archived.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 146964,
+      "sha256": "6500058203b7203246553430051f886ff37fb89c4a00e7f6f9ca785e79333475",
+      "used_in": [
+        "main/05-own-the-sentence-owned-sentence-contracts.md",
+        "workbook/02-phase-contracts.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-05-sentence-lifecycle.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-06-gate-pipeline",
+      "kind": "figure",
+      "title": "Figure Gate Pipeline",
+      "path": "assets/figures/fig-06-gate-pipeline.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The deterministic gates in the order they run, and what each one blocks.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 135714,
+      "sha256": "56247e3bb92bc1e20415c877f938c7bc18c290364d5db57c64e9d53d9aedea0d",
+      "used_in": [
+        "main/06-conduct-the-vibe-deterministic-gates.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-06-gate-pipeline.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-07-queue-lifecycle",
+      "kind": "figure",
+      "title": "Figure Queue Lifecycle",
+      "path": "assets/figures/fig-07-queue-lifecycle.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "One queue ticket: idempotency key, breaker states, shed decision and the dead-letter path.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 147622,
+      "sha256": "1b5281be771856593a31e4cc143642b72eb3a09dd63841acb6132d26ffdf8518",
+      "used_in": [
+        "main/08-remember-the-queue-idempotency-under-pressure.md",
+        "workbook/03-phase-runtime.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-07-queue-lifecycle.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-08-memory-cage-flow",
+      "kind": "figure",
+      "title": "Figure Memory Cage Flow",
+      "path": "assets/figures/fig-08-memory-cage-flow.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The memory cage: chunk, hash, approve, retrieve, cite or refuse.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 132837,
+      "sha256": "c6939c58b586004a5dad3fdd4ad6abb4bd07c1345fe162ab6a32cc60a4086265",
+      "used_in": [
+        "main/09-cage-the-memory-hashes-citations-ledger.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-08-memory-cage-flow.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-09-ledger-hash-chain",
+      "kind": "figure",
+      "title": "Figure Ledger Hash Chain",
+      "path": "assets/figures/fig-09-ledger-hash-chain.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The hash-chained ledger and how a single tampered row is detected.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 161428,
+      "sha256": "6588a633ba6f9e603d6a89ff640bbe23657e37028ecee96eec49a587c2756ed8",
+      "used_in": [
+        "main/09-cage-the-memory-hashes-citations-ledger.md",
+        "workbook/04-phase-economics.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-09-ledger-hash-chain.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-10-eval-loop",
+      "kind": "figure",
+      "title": "Figure Eval Loop",
+      "path": "assets/figures/fig-10-eval-loop.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Thirty golden questions, verdicts, and the rope that gets shortened when the count lies.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 119657,
+      "sha256": "670430f76934a58e84a120c8b1bb4474b8467b42374d6115c7ae22be3190b03c",
+      "used_in": [
+        "main/10-evals-golden-questions-and-model-drift.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-10-eval-loop.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-11-cost-per-outcome",
+      "kind": "figure",
+      "title": "Figure Cost Per Outcome",
+      "path": "assets/figures/fig-11-cost-per-outcome.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Cost and lumen cost per outcome for a week of real-looking work.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 131355,
+      "sha256": "1fb9ce1e54e1b1f0ae304c6c8b68a4657d46b813abb083d5083146ba31e72745",
+      "used_in": [
+        "main/11-cost-per-outcome-without-tears.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-11-cost-per-outcome.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-12-defence-layers",
+      "kind": "figure",
+      "title": "Figure Defence Layers",
+      "path": "assets/figures/fig-12-defence-layers.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Layered prompt-injection defences between hostile content and a tool call.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 184945,
+      "sha256": "9b8d6d5c1055548987669c0ee8d497fb428d0de0d185431f89be1433d0da48ad",
+      "used_in": [
+        "main/12-security-threat-model-for-agentic-systems.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-12-defence-layers.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-13-capacity-plan",
+      "kind": "figure",
+      "title": "Figure Capacity Plan",
+      "path": "assets/figures/fig-13-capacity-plan.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Review capacity as a plan: demand, committed lumens, reserve, and the overflow line.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 90196,
+      "sha256": "e92e9e9987f53484308eadf36357ba65058633c6212782c25202d63020fcba45",
+      "used_in": [
+        "main/13-incident-response-and-the-friday-rehearsal.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-13-capacity-plan.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-14-gate-boundaries",
+      "kind": "figure",
+      "title": "Figure Gate Boundaries",
+      "path": "assets/figures/fig-14-gate-boundaries.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "Where the gates sit — pre-commit, CI, night build, release, payout, memory write.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 141611,
+      "sha256": "e383f35923e8ed9901b48c2dbc5c55267e3c7d8d836a1f2e45433fd7d8eab029",
+      "used_in": [
+        "main/14-the-micro-team-when-to-hire-and-when-not-to.md",
+        "workbook/05-phase-growth.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-14-gate-boundaries.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-15-micro-team",
+      "kind": "figure",
+      "title": "Figure Micro Team",
+      "path": "assets/figures/fig-15-micro-team.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "A 2.5-person week: two humans, an agent bench, and the review bottleneck between them.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 123166,
+      "sha256": "8380fc90a7bb3930f2d3be8bc3936ec1594a1d20e76f6e043606cb04794591b7",
+      "used_in": [
+        "main/14-the-micro-team-when-to-hire-and-when-not-to.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-15-micro-team.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-16-90-day-roadmap",
+      "kind": "figure",
+      "title": "Figure 90 Day Roadmap",
+      "path": "assets/figures/fig-16-90-day-roadmap.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The 30/60/90 conductor plan with its gate dates and evidence.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 146352,
+      "sha256": "b192329463e7a13948a76b26cc09394c0395c59ecad0c6f0c55a1be1cac1e1a2",
+      "used_in": [
+        "main/16-the-90-day-conductor-plan.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-16-90-day-roadmap.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "figure-fig-17-evidence-trail",
+      "kind": "figure",
+      "title": "Figure Evidence Trail",
+      "path": "assets/figures/fig-17-evidence-trail.png",
+      "category": "comic",
+      "tags": [
+        "technical-figure",
+        "generated",
+        "diagram"
+      ],
+      "summary": "The evidence trail: sentence, gate, ledger, evals, bundle, audit.",
+      "source": "generated",
+      "medium": "image/png",
+      "generator": "tools/make-figures.py",
+      "bytes": 144668,
+      "sha256": "51a23ccac57f9aba529c1d0eee0db63ffd49008667591b8708c993a6f3dbd56f",
+      "used_in": [
+        "main/15-observability-evidence-and-passing-an-audit.md",
+        "main/16-the-90-day-conductor-plan.md",
+        "workbook/05-phase-growth.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/figures/fig-17-evidence-trail.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-book-cover-workbook",
+      "kind": "cartoon",
+      "title": "Book Cover Workbook",
+      "path": "assets/cartoons/book-cover-workbook.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "book cover workbook — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 247460,
+      "sha256": "0a1125e653c2d5f926a86d098e8041c9d5af4ec31ae9f99ad1361f9d83a110c7",
+      "used_in": [
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/book-cover-workbook.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-book-cover",
+      "kind": "cartoon",
+      "title": "Book Cover",
+      "path": "assets/cartoons/book-cover.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "book cover — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 158943,
+      "sha256": "4de89c299b1601ea829833a2dd8b1869cf02f5e0062662b7daf7546143296164",
+      "used_in": [
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/lib/crossmap.ts",
+        "website/src/pages/BookReaderPage.tsx",
+        "website/src/pages/BooksPage.tsx",
+        "website/src/pages/HomePage.tsx"
+      ],
+      "url": "assets/cartoons/book-cover.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-conductor",
+      "kind": "cartoon",
+      "title": "Conductor",
+      "path": "assets/cartoons/conductor.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "conductor — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 232294,
+      "sha256": "fc6a4609255e1f56ae56c25d8e2e276c2c39ad6941d266dcd6094f56dce825da",
+      "used_in": [
+        "main/03-the-ai-native-org-chart-six-roles.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/pages/HomePage.tsx"
+      ],
+      "url": "assets/cartoons/conductor.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-cost-meter",
+      "kind": "cartoon",
+      "title": "Cost Meter",
+      "path": "assets/cartoons/cost-meter.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "cost meter — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 126370,
+      "sha256": "65704323744b6481a55e15dc2e362228c91f1504431071d441fa51a38b209350",
+      "used_in": [
+        "main/11-cost-per-outcome-without-tears.md",
+        "main/16-the-90-day-conductor-plan.md",
+        "workbook/04-phase-economics.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/cost-meter.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-gate-checkpoint",
+      "kind": "cartoon",
+      "title": "Gate Checkpoint",
+      "path": "assets/cartoons/gate-checkpoint.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "gate checkpoint — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 145817,
+      "sha256": "94df3b137ab80e4f407a0009d2979a2848825ac1cf64ef92b792232f5b0374ba",
+      "used_in": [
+        "main/06-conduct-the-vibe-deterministic-gates.md",
+        "main/07-least-privilege-tool-registry-and-red-buttons.md",
+        "main/14-the-micro-team-when-to-hire-and-when-not-to.md",
+        "workbook/02-phase-contracts.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/gate-checkpoint.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-gate-dino",
+      "kind": "cartoon",
+      "title": "Gate Dino",
+      "path": "assets/cartoons/gate-dino.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "gate dino — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 89992,
+      "sha256": "de75b73a8a04d6eccd1ba1d7504e5a44b9aaf0b606f8ce1b6f1bdb96c80676e5",
+      "used_in": [
+        "main/05-own-the-sentence-owned-sentence-contracts.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/gate-dino.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-golden-evals",
+      "kind": "cartoon",
+      "title": "Golden Evals",
+      "path": "assets/cartoons/golden-evals.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "golden evals — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 132142,
+      "sha256": "2e93cdb8eb3e39409c31ff8f5d614874a792fd261f954f3871e94d6b6094bcfb",
+      "used_in": [
+        "main/10-evals-golden-questions-and-model-drift.md",
+        "workbook/04-phase-economics.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/golden-evals.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-hash-ledger",
+      "kind": "cartoon",
+      "title": "Hash Ledger",
+      "path": "assets/cartoons/hash-ledger.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "hash ledger — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 128441,
+      "sha256": "adbee87a6b540a3b1de612c31f671ae6198626d0fde972a6678fbb63e0655fa3",
+      "used_in": [
+        "main/15-observability-evidence-and-passing-an-audit.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/pages/HomePage.tsx"
+      ],
+      "url": "assets/cartoons/hash-ledger.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-hawker-queue",
+      "kind": "cartoon",
+      "title": "Hawker Queue",
+      "path": "assets/cartoons/hawker-queue.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "hawker queue — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 160112,
+      "sha256": "6200c5e2e8c6dbe2a546ddcbcdf9db30f330457f98b5aabbe4dc5c8210c3efe2",
+      "used_in": [
+        "main/08-remember-the-queue-idempotency-under-pressure.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/hawker-queue.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-idempotency-stamp",
+      "kind": "cartoon",
+      "title": "Idempotency Stamp",
+      "path": "assets/cartoons/idempotency-stamp.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "idempotency stamp — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 115961,
+      "sha256": "e07f701ed2b5a3d975c4c8e6a5122ea4803410008e6bed2c46d1ab114e792322",
+      "used_in": [
+        "main/08-remember-the-queue-idempotency-under-pressure.md",
+        "workbook/03-phase-runtime.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/idempotency-stamp.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-incident-drill",
+      "kind": "cartoon",
+      "title": "Incident Drill",
+      "path": "assets/cartoons/incident-drill.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "incident drill — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 190883,
+      "sha256": "82e133a726d00e1546a2eabffdcab9b17b0bee506a62cf09c5571fef93b0c8c9",
+      "used_in": [
+        "main/13-incident-response-and-the-friday-rehearsal.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/incident-drill.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-lumen-receipt",
+      "kind": "cartoon",
+      "title": "Lumen Receipt",
+      "path": "assets/cartoons/lumen-receipt.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "lumen receipt — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 78149,
+      "sha256": "3284648584516062f4489d8e9f71eed679edfe676f6c6c21499395c6ca7be46b",
+      "used_in": [
+        "main/02-the-lumen-unit-and-review-capacity.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/pages/HomePage.tsx"
+      ],
+      "url": "assets/cartoons/lumen-receipt.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-memory-cage",
+      "kind": "cartoon",
+      "title": "Memory Cage",
+      "path": "assets/cartoons/memory-cage.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "memory cage — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 111720,
+      "sha256": "37f0b5a95b072f012ee7f0bd54ea413115153c641cb08a0597e0fc72867def32",
+      "used_in": [
+        "main/09-cage-the-memory-hashes-citations-ledger.md",
+        "workbook/03-phase-runtime.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/memory-cage.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-micro-team",
+      "kind": "cartoon",
+      "title": "Micro Team",
+      "path": "assets/cartoons/micro-team.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "micro team — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 174705,
+      "sha256": "f8c5051ca1e84fd13906e8014ed923eaa8132c34c2ffa50832e51f6af807609b",
+      "used_in": [
+        "main/14-the-micro-team-when-to-hire-and-when-not-to.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/micro-team.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-prompt-injection-wolf",
+      "kind": "cartoon",
+      "title": "Prompt Injection Wolf",
+      "path": "assets/cartoons/prompt-injection-wolf.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "prompt injection wolf — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 104585,
+      "sha256": "453020cae0b82cffa31920f722b02ad548d96a8636775c2bee6841e61e81b68b",
+      "used_in": [
+        "main/12-security-threat-model-for-agentic-systems.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/prompt-injection-wolf.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-release-the-boy",
+      "kind": "cartoon",
+      "title": "Release The Boy",
+      "path": "assets/cartoons/release-the-boy.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "release the boy — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 170401,
+      "sha256": "d80d87b47c45ca6287c4bf3c8cde67c4f426b70f24c8aec6b3688d30e993b45b",
+      "used_in": [
+        "main/11-cost-per-outcome-without-tears.md",
+        "main/13-incident-response-and-the-friday-rehearsal.md",
+        "main/16-the-90-day-conductor-plan.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/release-the-boy.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-review-overload",
+      "kind": "cartoon",
+      "title": "Review Overload",
+      "path": "assets/cartoons/review-overload.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "review overload — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 149280,
+      "sha256": "04d4d9b73b0e828fb9de75652c12573e802d39bb3a6a952ef3482a346802ac30",
+      "used_in": [
+        "main/02-the-lumen-unit-and-review-capacity.md",
+        "main/14-the-micro-team-when-to-hire-and-when-not-to.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/review-overload.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-sentence-door-key",
+      "kind": "cartoon",
+      "title": "Sentence Door Key",
+      "path": "assets/cartoons/sentence-door-key.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "sentence door key — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 179234,
+      "sha256": "fb6a5ce7d4852c32b65708445de62879e882cc85bfd59623b755abc465e72822",
+      "used_in": [
+        "main/05-own-the-sentence-owned-sentence-contracts.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/sentence-door-key.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-teach-one-person",
+      "kind": "cartoon",
+      "title": "Teach One Person",
+      "path": "assets/cartoons/teach-one-person.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "teach one person — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 129960,
+      "sha256": "a2d71927224909c6550a894f87bfe84c6ca0005fe09f08c37a7104f07e9d8ff7",
+      "used_in": [
+        "main/16-the-90-day-conductor-plan.md",
+        "workbook/05-phase-growth.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts"
+      ],
+      "url": "assets/cartoons/teach-one-person.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "cartoon-workbench-day",
+      "kind": "cartoon",
+      "title": "Workbench Day",
+      "path": "assets/cartoons/workbench-day.png",
+      "category": "comic",
+      "tags": [
+        "illustration",
+        "generated",
+        "shophouse-style"
+      ],
+      "summary": "workbench day — flat-vector illustration generated for this ecosystem, no embedded text.",
+      "source": "generated",
+      "medium": "image/png",
+      "bytes": 182355,
+      "sha256": "fdc27533cfc10aa8f4dac69c69abfbc6bb597f414fb84f3e317a6b27fd8a84f7",
+      "used_in": [
+        "workbook/00-front-matter.md",
+        "website/src/lib/artwork.ts",
+        "website/src/lib/catalogue.ts",
+        "website/src/pages/BookReaderPage.tsx",
+        "website/src/pages/BooksPage.tsx"
+      ],
+      "url": "assets/cartoons/workbench-day.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-set-antd",
+      "kind": "comic",
+      "title": "Plates from The One Person Company: The AI-Native Team",
+      "path": "assets/reused/",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "comic-plates",
+        "antd",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "square plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate"
+      ],
+      "summary": "14 plates reused from The One Person Company: The AI-Native Team: a young boy repairs a vintage radio with tools; a man stands beside a cracked whiteboard displaying a timeline; people gather around a table eating noodles while listening to a speaker and more. Extracted from the author's own manuscript, de-duplicated by content hash, resized to at most 1344 px and palette-quantised.",
+      "source": "reused",
+      "medium": "image-set",
+      "pages": [
+        "assets/reused/antd-01.png",
+        "assets/reused/antd-02.png",
+        "assets/reused/antd-03.png",
+        "assets/reused/antd-04.png",
+        "assets/reused/antd-05.png",
+        "assets/reused/antd-06.png",
+        "assets/reused/antd-07.png",
+        "assets/reused/antd-08.png",
+        "assets/reused/antd-09.png",
+        "assets/reused/antd-10.png",
+        "assets/reused/antd-11.png",
+        "assets/reused/antd-12.png",
+        "assets/reused/antd-13.png",
+        "assets/reused/antd-14.png"
+      ],
+      "page_count": 14,
+      "bytes": 5127457,
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "provenance": [
+        {
+          "file": "assets/reused/antd-01.png",
+          "subject": "A young boy repairs a vintage radio with tools",
+          "source_part": "word/media/image1.png",
+          "original_sha256": "027ede18324865934d8763a14cecdd23a36261c02b2ec5976bc1d5a592132355"
+        },
+        {
+          "file": "assets/reused/antd-02.png",
+          "subject": "A man stands beside a cracked whiteboard displaying a timeline",
+          "source_part": "word/media/image10.png",
+          "original_sha256": "c221693897b5419ddb4e13fbfc1a39b12b363f699b803424a5879822cb86a834"
+        },
+        {
+          "file": "assets/reused/antd-03.png",
+          "subject": "People gather around a table eating noodles while listening to a speaker",
+          "source_part": "word/media/image11.png",
+          "original_sha256": "81f3b6d66cb9f642f4dfa299ab9afe22a49e3310e7c920f8dc6563138120b4c7"
+        },
+        {
+          "file": "assets/reused/antd-04.png",
+          "subject": "A boy reads a book on a balcony overlooking a ship at sunset",
+          "source_part": "word/media/image12.png",
+          "original_sha256": "6d38e00e1dc750ae3a7b80947fa9cd233f7d35be129981bece1414068d6d32e4"
+        },
+        {
+          "file": "assets/reused/antd-05.png",
+          "subject": "Intricate blue and gold mandala with doors, boats, and birdcages",
+          "source_part": "word/media/image13.png",
+          "original_sha256": "018ef54562569cb928fa49a326244213952f842a96474a77ba9ab60010a004ce"
+        },
+        {
+          "file": "assets/reused/antd-06.png",
+          "subject": "Green dinosaur on a cake next to a laughing baby",
+          "source_part": "word/media/image14.png",
+          "original_sha256": "38a1ea79a806f5ade8c75442e33f9ed0099f509b236c40d9a47c567243a1ff36"
+        },
+        {
+          "file": "assets/reused/antd-07.png",
+          "subject": "Tabby cat sleeping peacefully on a closed silver laptop",
+          "source_part": "word/media/image2.png",
+          "original_sha256": "ff7e2433a80aa283cb43b66a8b941d1ffca35a78bec5585db6663c08dcc6a359"
+        },
+        {
+          "file": "assets/reused/antd-08.png",
+          "subject": "Storefront window displaying cakes below handwritten text reading RTBCEV",
+          "source_part": "word/media/image3.png",
+          "original_sha256": "83550adf682e13a8893c9f66166eac861e25c41af15b0dc7f3b00779428f39e8"
+        },
+        {
+          "file": "assets/reused/antd-09.png",
+          "subject": "Woman uses laptop outdoors at sunset",
+          "source_part": "word/media/image4.png",
+          "original_sha256": "385d23fb30a00ace57dbb633aa153c8c89a1ac7378e8c2b8a6bfab4bafe878ea"
+        },
+        {
+          "file": "assets/reused/antd-10.png",
+          "subject": "Abstract network of connected human figures",
+          "source_part": "word/media/image5.png",
+          "original_sha256": "de360a0d493f769c62205b60fe9f6a6a8ec9618ccff5c24a44ccf00c8c594e45"
+        },
+        {
+          "file": "assets/reused/antd-11.png",
+          "subject": "Office desk with computer and papers at night",
+          "source_part": "word/media/image6.png",
+          "original_sha256": "e3d66ecb3e33b8f560de082a9ef5316972150518852d96ea1e1954ad336dadee"
+        },
+        {
+          "file": "assets/reused/antd-12.png",
+          "subject": "Crowded street market scene with a printer",
+          "source_part": "word/media/image7.png",
+          "original_sha256": "ba6385a624788c49edcaffadf32b623e217552ff9a85d5ac906a3504f1de0e36"
+        },
+        {
+          "file": "assets/reused/antd-13.png",
+          "subject": "Money is trapped in a birdcage during a rainy night",
+          "source_part": "word/media/image8.png",
+          "original_sha256": "ebeb6d769475ca89e4129fec9875a429f8c7fd0359e0ef4124be8231ace638e7"
+        },
+        {
+          "file": "assets/reused/antd-14.png",
+          "subject": "A green toy dinosaur stands on a beach near sandcastle",
+          "source_part": "word/media/image9.png",
+          "original_sha256": "836b64d13be0db5cf0c40e0c69bd24851b690fce0988354fe6157cc813ede792"
+        }
+      ],
+      "url": "assets/reused/",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-set-bantd",
+      "kind": "comic",
+      "title": "Plates from Building AI-Native Teams",
+      "path": "assets/reused/",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "comic-plates",
+        "bantd",
+        "tall plate",
+        "square plate",
+        "tall plate",
+        "wide plate",
+        "wide plate",
+        "square plate",
+        "wide plate",
+        "square plate",
+        "square plate",
+        "square plate",
+        "square plate",
+        "square plate",
+        "square plate",
+        "square plate",
+        "square plate",
+        "tall plate",
+        "tall plate",
+        "tall plate",
+        "tall plate",
+        "tall plate",
+        "tall plate",
+        "tall plate"
+      ],
+      "summary": "22 plates reused from Building AI-Native Teams: a conductor leads a robotic orchestra performing under review bubble; an angry robot points while a woman holds a clipboard; robot holds filing cabinet while masked envelope steals data and more. Extracted from the author's own manuscript, de-duplicated by content hash, resized to at most 1408 px and palette-quantised.",
+      "source": "reused",
+      "medium": "image-set",
+      "pages": [
+        "assets/reused/bantd-01.jpg",
+        "assets/reused/bantd-02.jpg",
+        "assets/reused/bantd-03.jpg",
+        "assets/reused/bantd-04.png",
+        "assets/reused/bantd-05.png",
+        "assets/reused/bantd-06.png",
+        "assets/reused/bantd-07.png",
+        "assets/reused/bantd-08.png",
+        "assets/reused/bantd-09.png",
+        "assets/reused/bantd-10.png",
+        "assets/reused/bantd-11.png",
+        "assets/reused/bantd-12.png",
+        "assets/reused/bantd-13.png",
+        "assets/reused/bantd-14.png",
+        "assets/reused/bantd-15.png",
+        "assets/reused/bantd-16.jpg",
+        "assets/reused/bantd-17.jpg",
+        "assets/reused/bantd-18.jpg",
+        "assets/reused/bantd-19.jpg",
+        "assets/reused/bantd-20.jpg",
+        "assets/reused/bantd-21.jpg",
+        "assets/reused/bantd-22.jpg"
+      ],
+      "page_count": 22,
+      "bytes": 4588117,
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "provenance": [
+        {
+          "file": "assets/reused/bantd-01.jpg",
+          "subject": "A conductor leads a robotic orchestra performing under review bubble",
+          "source_part": "word/media/image1.jpeg",
+          "original_sha256": "6e2468fb1c403e968b6b926cd6b59991e6de8b8146922bbbb352936bb4627880"
+        },
+        {
+          "file": "assets/reused/bantd-02.jpg",
+          "subject": "An angry robot points while a woman holds a clipboard",
+          "source_part": "word/media/image10.jpeg",
+          "original_sha256": "8a29b557c697cf54468f49a4328cf5aaca2529801ebbedb01f8f0dde5bbfd53c"
+        },
+        {
+          "file": "assets/reused/bantd-03.jpg",
+          "subject": "Robot holds filing cabinet while masked envelope steals data",
+          "source_part": "word/media/image11.jpeg",
+          "original_sha256": "f79bf14f42765ae64b415ce40895c71f355c89739b7e825f04cf0dcf8e0f102f"
+        },
+        {
+          "file": "assets/reused/bantd-04.png",
+          "subject": "Blue diagram showing architect-solopreneur mindset and autonomous system workflows",
+          "source_part": "word/media/image12.png",
+          "original_sha256": "c729c1f51c123ed1b041da9661e37a2aa9f1ddd7d850d31edfc8e5c220633ea1"
+        },
+        {
+          "file": "assets/reused/bantd-05.png",
+          "subject": "Complex blue technical diagram of edge gatekeeper and orchestration layers",
+          "source_part": "word/media/image13.png",
+          "original_sha256": "603ec0721361c6da9adfdd5a792964832e7f9e16772d122a80de34b0eb32abf2"
+        },
+        {
+          "file": "assets/reused/bantd-06.png",
+          "subject": "Three-layer isometric stack showing API, business logic, and data flow",
+          "source_part": "word/media/image14.png",
+          "original_sha256": "579b3af6492176aa758d6fb18c7a5389ac98e0c5355c84276f5cbf519520dd02"
+        },
+        {
+          "file": "assets/reused/bantd-07.png",
+          "subject": "Chain of four pillars illustrating durable orchestration principles and AI",
+          "source_part": "word/media/image15.png",
+          "original_sha256": "7d3204dbb81aaaad1e3d0a5d5af09f6a087cc32cc37d82b5946118623c044fc8"
+        },
+        {
+          "file": "assets/reused/bantd-08.png",
+          "subject": "Diagram showing a critic agent managing proposed changes and architecture drift",
+          "source_part": "word/media/image16.png",
+          "original_sha256": "c916a19a359bea1e5383d48e52ffb0c008139af696232903225b5394f698b4c4"
+        },
+        {
+          "file": "assets/reused/bantd-09.png",
+          "subject": "Staircase diagram depicting sequential security, complexity, and exception verification stages",
+          "source_part": "word/media/image17.png",
+          "original_sha256": "e76e0e8ca83a58b6b55079e943e7815e067f60e9cca3238703a35ebf5811d5fa"
+        },
+        {
+          "file": "assets/reused/bantd-10.png",
+          "subject": "Open ledger recording authorized variances alongside a ticking time bomb metaphor",
+          "source_part": "word/media/image18.png",
+          "original_sha256": "04b3c2c6e24ab1259ede65fdece4435b3c8f24450e87950778cf488ea690f2b0"
+        },
+        {
+          "file": "assets/reused/bantd-11.png",
+          "subject": "A central hub connects five governance modules in a diagram",
+          "source_part": "word/media/image19.png",
+          "original_sha256": "372600c04520ffe4c755b54258fde83f4d574926cc54e4f97df67fef59575f42"
+        },
+        {
+          "file": "assets/reused/bantd-12.png",
+          "subject": "Abundant production is filtered by limited oversight capacity into linear reading",
+          "source_part": "word/media/image2.png",
+          "original_sha256": "41cc87fe64e3663920206c7ff564fb397135ba76b2e3ebf9b11fc40949df0816"
+        },
+        {
+          "file": "assets/reused/bantd-13.png",
+          "subject": "A hiker traverses a path showing observability and durable orchestration concepts",
+          "source_part": "word/media/image20.png",
+          "original_sha256": "9a58a8bb68161bc41f7ec4543e01226139c0b87ccd5c8d27ee2ab4e6ffe9c5a7"
+        },
+        {
+          "file": "assets/reused/bantd-14.png",
+          "subject": "An automated audit flow with circuit breakers ensures system resilience",
+          "source_part": "word/media/image21.png",
+          "original_sha256": "bdbb982cc8c0b2566df4c437e6f5e988b227a3ae633e8a15f25a447861c32919"
+        },
+        {
+          "file": "assets/reused/bantd-15.png",
+          "subject": "A flowchart shows a four-week process for review, gates, and pricing",
+          "source_part": "word/media/image22.png",
+          "original_sha256": "645940a415e70d77bc6ed47d6f4097afa5392693d0e6e4086de4042282e85a86"
+        },
+        {
+          "file": "assets/reused/bantd-16.jpg",
+          "subject": "A person climbs stairs labeled Solo to Multi-squad toward a flag",
+          "source_part": "word/media/image3.jpeg",
+          "original_sha256": "bacdc23d900779e4082ef291c60e51cf8ea3eccef91430227a6f8cadce1ea897"
+        },
+        {
+          "file": "assets/reused/bantd-17.jpg",
+          "subject": "A woman with blueprints supervises robots building a brick wall",
+          "source_part": "word/media/image4.jpeg",
+          "original_sha256": "a101267b0810daf966d68cc3e6d2a8c0368e3d2cae46e56a0e5e6e68ec6890fc"
+        },
+        {
+          "file": "assets/reused/bantd-18.jpg",
+          "subject": "A man on a unicycle juggles balls while a robot holds a net",
+          "source_part": "word/media/image5.jpeg",
+          "original_sha256": "c3e63653529977a7e510d75ddce6a8e02f235dc2b7511b0b132982999556119b"
+        },
+        {
+          "file": "assets/reused/bantd-19.jpg",
+          "subject": "A woman monitors AI teammates handling different software roles",
+          "source_part": "word/media/image6.jpeg",
+          "original_sha256": "81a2edeace07c4175f6d49981e785c033f77a00809a0f180413c75230c4a5387"
+        },
+        {
+          "file": "assets/reused/bantd-20.jpg",
+          "subject": "An AI robot accidentally causes a server fire, alarming the developer",
+          "source_part": "word/media/image7.jpeg",
+          "original_sha256": "cbf643d7011c5e910b1d9fd9a30c8e902f4841c0cc208a496cc4fe3de76bddc4"
+        },
+        {
+          "file": "assets/reused/bantd-21.jpg",
+          "subject": "An AI chef serves tangled code spaghetti to a confused programmer",
+          "source_part": "word/media/image8.jpeg",
+          "original_sha256": "83bc86bc0811037dc436d049adfcecdb59a757e761d3126138d2975f70c0fd57"
+        },
+        {
+          "file": "assets/reused/bantd-22.jpg",
+          "subject": "A developer patches a leaking \"AI COST\" bucket to save money",
+          "source_part": "word/media/image9.jpeg",
+          "original_sha256": "ed355117ed6eade3b1a51a002229cf2d56429a71588e57b6a4ef1a31ee036ead"
+        }
+      ],
+      "url": "assets/reused/",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-set-dev",
+      "kind": "comic",
+      "title": "Plates from The One Person Company Devotional",
+      "path": "assets/reused/",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "comic-plates",
+        "dev",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate"
+      ],
+      "summary": "6 plates reused from The One Person Company Devotional: a man prays while a sad robot sits near a table; a man leads three robots holding lanterns along a path; a man writes as a happy robot brings him tea and more. Extracted from the author's own manuscript, de-duplicated by content hash, resized to at most 1920 px and palette-quantised.",
+      "source": "reused",
+      "medium": "image-set",
+      "pages": [
+        "assets/reused/dev-01.jpg",
+        "assets/reused/dev-02.jpg",
+        "assets/reused/dev-03.jpg",
+        "assets/reused/dev-04.jpg",
+        "assets/reused/dev-05.jpg",
+        "assets/reused/dev-06.jpg"
+      ],
+      "page_count": 6,
+      "bytes": 1163521,
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "provenance": [
+        {
+          "file": "assets/reused/dev-01.jpg",
+          "subject": "A man prays while a sad robot sits near a table",
+          "source_part": "word/media/image1.jpeg",
+          "original_sha256": "be31f991066b3556c084f14a1d806cafa3b68e037c46d289cae692e9685c96ce"
+        },
+        {
+          "file": "assets/reused/dev-02.jpg",
+          "subject": "A man leads three robots holding lanterns along a path",
+          "source_part": "word/media/image2.jpeg",
+          "original_sha256": "cd6972fd21f39925fc1321baa5c53fd6989989daf6c466e283010f648b564128"
+        },
+        {
+          "file": "assets/reused/dev-03.jpg",
+          "subject": "A man writes as a happy robot brings him tea",
+          "source_part": "word/media/image3.jpeg",
+          "original_sha256": "c41ae4e9aacf4e532e0c23a69b0c3479ae78eb5a300e099118c5aa1c6384aa59"
+        },
+        {
+          "file": "assets/reused/dev-04.jpg",
+          "subject": "A man reaches for a backpack handed down by a giant hand",
+          "source_part": "word/media/image4.jpeg",
+          "original_sha256": "50dd448bf721b297f117644f132715c6be70ce80b333877a1b654805f17e26ea"
+        },
+        {
+          "file": "assets/reused/dev-05.jpg",
+          "subject": "Nighttime window view with stars and a crescent moon",
+          "source_part": "word/media/image5.jpeg",
+          "original_sha256": "785c4650b9f864b68aeb62da16cf2061e1542f77c4cbf2f364a31694c4b3cbd0"
+        },
+        {
+          "file": "assets/reused/dev-06.jpg",
+          "subject": "A man and a robot tend to a potted plant together",
+          "source_part": "word/media/image6.jpeg",
+          "original_sha256": "11885664c220d3911e7ce16b6937b38ae67bad888d5c2190c5855c5908977580"
+        }
+      ],
+      "url": "assets/reused/",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-set-novel",
+      "kind": "comic",
+      "title": "Plates from The One Person Company (the novel that teaches)",
+      "path": "assets/reused/",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "comic-plates",
+        "novel",
+        "tall plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "square plate",
+        "wide plate",
+        "wide plate",
+        "square plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate"
+      ],
+      "summary": "12 plates reused from The One Person Company (the novel that teaches): the cover of the book \"the one-person company\" by sean wong; a minimalist illustration of a sailboat on water beneath a sun; timeline with seven dots showing the 2 a.m. incident and one fix per seal and more. Extracted from the author's own manuscript, de-duplicated by content hash, resized to at most 2379 px and palette-quantised.",
+      "source": "reused",
+      "medium": "image-set",
+      "pages": [
+        "assets/reused/novel-01.png",
+        "assets/reused/novel-02.png",
+        "assets/reused/novel-03.png",
+        "assets/reused/novel-04.png",
+        "assets/reused/novel-05.png",
+        "assets/reused/novel-06.png",
+        "assets/reused/novel-07.png",
+        "assets/reused/novel-08.png",
+        "assets/reused/novel-09.png",
+        "assets/reused/novel-10.png",
+        "assets/reused/novel-11.png",
+        "assets/reused/novel-12.png"
+      ],
+      "page_count": 12,
+      "bytes": 268796,
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "provenance": [
+        {
+          "file": "assets/reused/novel-01.png",
+          "subject": "The cover of the book \"The One-Person Company\" by Sean Wong",
+          "source_part": "word/media/image1.png",
+          "original_sha256": "d310e1dbee3c4440d1aad07a8f6b9db119bafa85540523062d70ae3e38dc3040"
+        },
+        {
+          "file": "assets/reused/novel-02.png",
+          "subject": "A minimalist illustration of a sailboat on water beneath a sun",
+          "source_part": "word/media/image10.png",
+          "original_sha256": "a8b72e51ddab148b1f4b55dfbbc3b53b58df43f1a2a04d0c0c6421009ac039dd"
+        },
+        {
+          "file": "assets/reused/novel-03.png",
+          "subject": "Timeline with seven dots showing the 2 a.m. incident and one fix per seal",
+          "source_part": "word/media/image11.png",
+          "original_sha256": "0359eaa40d1cfab15e1d605490994acf9665226e1c68be006de6305ceafdf1d7"
+        },
+        {
+          "file": "assets/reused/novel-04.png",
+          "subject": "Graduation arc diagram with four circles from SOLO to SCHOOL connected by arrows",
+          "source_part": "word/media/image12.png",
+          "original_sha256": "cdd5a12b1806efa67b273a39f316f3dcd09e0466087de1440777d3db44f9ba7b"
+        },
+        {
+          "file": "assets/reused/novel-05.png",
+          "subject": "Four seals of the One-Person Company diagram with central circle and four surrounding circles",
+          "source_part": "word/media/image2.png",
+          "original_sha256": "fd73f2707d5ba74be5e59e13d39439fccb8e0ebee8a0d1f821cff342d6f310c8"
+        },
+        {
+          "file": "assets/reused/novel-06.png",
+          "subject": "The Company Arc timeline with twelve numbered circles depicting the hero's journey stages",
+          "source_part": "word/media/image3.png",
+          "original_sha256": "93c29399dac8b2406abb2eb9a5c813b574f14eff94be8390a0f8285e30e6d02a"
+        },
+        {
+          "file": "assets/reused/novel-07.png",
+          "subject": "A five-step diagram showing a process from pasted text to action",
+          "source_part": "word/media/image4.png",
+          "original_sha256": "0b760a4cdabb355270de747fbe65991a79bb0bb79dab2a487ab4a74b49434f92"
+        },
+        {
+          "file": "assets/reused/novel-08.png",
+          "subject": "A circular diagram illustrating \"The Practitioner's Loop\" with six steps",
+          "source_part": "word/media/image5.png",
+          "original_sha256": "26933fc2270f1a3470ad77967e007085c7a1929b3de19f5d02c23a755013cb47"
+        },
+        {
+          "file": "assets/reused/novel-09.png",
+          "subject": "A line graph titled \"The Review Capacity Curve — More Hours, Worse Judgement.\"",
+          "source_part": "word/media/image6.png",
+          "original_sha256": "3171fabc8234f67ba0ea62156482c1448b6647c5026b94c010b89a6dff4cdeec"
+        },
+        {
+          "file": "assets/reused/novel-10.png",
+          "subject": "An organizational chart for \"The Digital Team\" with one role at the top and five below it",
+          "source_part": "word/media/image7.png",
+          "original_sha256": "817cf769507d1364e7a7401f2624b53e9aa51399009d34e1875f7b7f832cfc7d"
+        },
+        {
+          "file": "assets/reused/novel-11.png",
+          "subject": "Queue diagram showing producer, worker, provider, and dead-letter flow",
+          "source_part": "word/media/image8.png",
+          "original_sha256": "ff1b68e9ade7df72346244942e770d64b0b4328f374043abe85fc988db74ac6b"
+        },
+        {
+          "file": "assets/reused/novel-12.png",
+          "subject": "Memory cage diagram with document hash retrieval and quarantine mismatch path",
+          "source_part": "word/media/image9.png",
+          "original_sha256": "9a96edf14de3fc2d3801f0312c705ff9c80f3031017eb5a0bf1c6d83ab08c0aa"
+        }
+      ],
+      "url": "assets/reused/",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-set-wb",
+      "kind": "comic",
+      "title": "Plates from The One Person Company Companion Workbook",
+      "path": "assets/reused/",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "comic-plates",
+        "wb",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate",
+        "wide plate"
+      ],
+      "summary": "8 plates reused from The One Person Company Companion Workbook: a man at a desk holding a pen as five robots queue up for their turn; a person timing three gray robots holding cards near a review budget hourglass; a worker robot presents a brick to an inspector robot holding a stamp and more. Extracted from the author's own manuscript, de-duplicated by content hash, resized to at most 1920 px and palette-quantised.",
+      "source": "reused",
+      "medium": "image-set",
+      "pages": [
+        "assets/reused/wb-01.jpg",
+        "assets/reused/wb-02.jpg",
+        "assets/reused/wb-03.jpg",
+        "assets/reused/wb-04.jpg",
+        "assets/reused/wb-05.jpg",
+        "assets/reused/wb-06.jpg",
+        "assets/reused/wb-07.jpg",
+        "assets/reused/wb-08.jpg"
+      ],
+      "page_count": 8,
+      "bytes": 1678892,
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "provenance": [
+        {
+          "file": "assets/reused/wb-01.jpg",
+          "subject": "A man at a desk holding a pen as five robots queue up for their turn",
+          "source_part": "word/media/image1.jpeg",
+          "original_sha256": "43f6a8113292844570713b4d2409c1c26bac25edc11e6059deac3a38445b1eac"
+        },
+        {
+          "file": "assets/reused/wb-02.jpg",
+          "subject": "A person timing three gray robots holding cards near a review budget hourglass",
+          "source_part": "word/media/image2.jpeg",
+          "original_sha256": "6e5df44b19b151b487369f662f57d7834db1a258aa98da8043ae1839a8eb66cf"
+        },
+        {
+          "file": "assets/reused/wb-03.jpg",
+          "subject": "A worker robot presents a brick to an inspector robot holding a stamp",
+          "source_part": "word/media/image3.jpeg",
+          "original_sha256": "deb3b7f9da363684d8af69190ae6c4ca501ab7c0a0890f86ee113d4d382c6973"
+        },
+        {
+          "file": "assets/reused/wb-04.jpg",
+          "subject": "An internet marketer catches outcome coins falling from a sales funnel into a piggy bank",
+          "source_part": "word/media/image4.jpeg",
+          "original_sha256": "644bfc67922f366163158ef9836ddad541145ad39108b4b7a62b653882f2b82b"
+        },
+        {
+          "file": "assets/reused/wb-05.jpg",
+          "subject": "A robot inspects threats like spam and phishing emails blocked by a security shield",
+          "source_part": "word/media/image5.jpeg",
+          "original_sha256": "0e5466bc65f010eda7831fe70db7481cbd16d098774e6ca1b07ee61b36c7925a"
+        },
+        {
+          "file": "assets/reused/wb-06.jpg",
+          "subject": "A person maps out business paths for building, selling, and supporting a product",
+          "source_part": "word/media/image6.jpeg",
+          "original_sha256": "d0d13e8fb5a8481f6a278f5ee6033927772b46d66ada1b3a88fe30c781348382"
+        },
+        {
+          "file": "assets/reused/wb-07.jpg",
+          "subject": "A man places a flag on a grid of robots",
+          "source_part": "word/media/image7.jpeg",
+          "original_sha256": "3acbd2a143bd2c5550b32a6bbe6b52f8d848e82b17b045654abbfe58c22c9a28"
+        },
+        {
+          "file": "assets/reused/wb-08.jpg",
+          "subject": "People conduct an incident rehearsal with a robot and server rack",
+          "source_part": "word/media/image8.jpeg",
+          "original_sha256": "8afa41c60ef88e7d8726a2708b90f992b6ffd52c4b127f87519ac1ea043804aa"
+        }
+      ],
+      "url": "assets/reused/",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-01",
+      "kind": "plate",
+      "title": "A young boy repairs a vintage radio with tools",
+      "path": "assets/reused/antd-01.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "A young boy repairs a vintage radio with tools. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 338753,
+      "sha256": "aa37c9046f8eec6cc354641911e764d2dc7a0f411f0a58e7eacba4633adacf95",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-01.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-02",
+      "kind": "plate",
+      "title": "A man stands beside a cracked whiteboard displaying a timeline",
+      "path": "assets/reused/antd-02.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "A man stands beside a cracked whiteboard displaying a timeline. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 203952,
+      "sha256": "ce61fcc2cb362242da7c01267b9bca68fa6ccc235a5692a43575586737423366",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-02.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-03",
+      "kind": "plate",
+      "title": "People gather around a table eating noodles while listening to a speaker",
+      "path": "assets/reused/antd-03.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "People gather around a table eating noodles while listening to a speaker. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 439561,
+      "sha256": "49c29216b2c8fa90a824db1566285cccf78ac8aba6037350a7f06403d5d900b6",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-03.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-04",
+      "kind": "plate",
+      "title": "A boy reads a book on a balcony overlooking a ship at sunset",
+      "path": "assets/reused/antd-04.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "A boy reads a book on a balcony overlooking a ship at sunset. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 420264,
+      "sha256": "cfbea8d628b0447d7887deeca03c21092e1723db9614baa738134c2b3eb7008f",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-04.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-05",
+      "kind": "plate",
+      "title": "Intricate blue and gold mandala with doors, boats, and birdcages",
+      "path": "assets/reused/antd-05.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "square plate"
+      ],
+      "summary": "Intricate blue and gold mandala with doors, boats, and birdcages. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1024×1024.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 603653,
+      "sha256": "2d880aeb1e775815d5ac7779005e83603dce985203ded451c17f9573eb340bea",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-05.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-06",
+      "kind": "plate",
+      "title": "Green dinosaur on a cake next to a laughing baby",
+      "path": "assets/reused/antd-06.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Green dinosaur on a cake next to a laughing baby. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 371919,
+      "sha256": "5e98e580799708fc33d739ec3d1a0d83510b2e52f39c32d761e0e183e3703594",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-06.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-07",
+      "kind": "plate",
+      "title": "Tabby cat sleeping peacefully on a closed silver laptop",
+      "path": "assets/reused/antd-07.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Tabby cat sleeping peacefully on a closed silver laptop. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 379496,
+      "sha256": "a460cbc4fe0b83d75c4a8c6103e5299c460addaf5b899477ebdb4077d25aae17",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-07.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-08",
+      "kind": "plate",
+      "title": "Storefront window displaying cakes below handwritten text reading RTBCEV",
+      "path": "assets/reused/antd-08.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Storefront window displaying cakes below handwritten text reading RTBCEV. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 372820,
+      "sha256": "ef9182be6ebd0484aebb701164457e5820b60f23966c2f85d36f946126dffe13",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-08.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-09",
+      "kind": "plate",
+      "title": "Woman uses laptop outdoors at sunset",
+      "path": "assets/reused/antd-09.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Woman uses laptop outdoors at sunset. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 373193,
+      "sha256": "4e00308ba78227c8a12f9bfe430973db3ee50335ae279d88c4f488cd3f73803d",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-09.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-10",
+      "kind": "plate",
+      "title": "Abstract network of connected human figures",
+      "path": "assets/reused/antd-10.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Abstract network of connected human figures. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 121013,
+      "sha256": "613fa19dd73184d7b987f3c1ed01986d4ecee5c99b407287bf57a5e53e614e69",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-10.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-11",
+      "kind": "plate",
+      "title": "Office desk with computer and papers at night",
+      "path": "assets/reused/antd-11.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Office desk with computer and papers at night. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 254870,
+      "sha256": "7b71fffdd586e4a2706b41534e30274f037f4c0110042044fa4ae610373e2281",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-11.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-12",
+      "kind": "plate",
+      "title": "Crowded street market scene with a printer",
+      "path": "assets/reused/antd-12.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Crowded street market scene with a printer. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 430517,
+      "sha256": "b709a15ef29a894586adc620a009ea47263785416328f3cc65891663586b9a39",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-12.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-13",
+      "kind": "plate",
+      "title": "Money is trapped in a birdcage during a rainy night",
+      "path": "assets/reused/antd-13.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "Money is trapped in a birdcage during a rainy night. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 438470,
+      "sha256": "c432f1b7de6654fcc3830680462dc482d8e2db87341274fef0a54949f5e1a6e4",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-13.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-antd-14",
+      "kind": "plate",
+      "title": "A green toy dinosaur stands on a beach near sandcastle",
+      "path": "assets/reused/antd-14.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "antd",
+        "wide plate"
+      ],
+      "summary": "A green toy dinosaur stands on a beach near sandcastle. Reused from The One Person Company: The AI-Native Team; full-colour illustration or photograph, 1344×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 378976,
+      "sha256": "12f40d9168eb075d68f7c46a2ba7a849b855017a9a169d8fb5b998c06ac88a0e",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/antd-14.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-01",
+      "kind": "plate",
+      "title": "A conductor leads a robotic orchestra performing under review bubble",
+      "path": "assets/reused/bantd-01.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "A conductor leads a robotic orchestra performing under review bubble. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 179489,
+      "sha256": "9e428ecaeee72efb0a4db6339fc9d4103422c9532245885834e5debff3e51d1e",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-01.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-02",
+      "kind": "plate",
+      "title": "An angry robot points while a woman holds a clipboard",
+      "path": "assets/reused/bantd-02.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "An angry robot points while a woman holds a clipboard. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1408×1760.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 247761,
+      "sha256": "b5ea0aa487716a03da48d97c48ab5fd915567be659bd00ea3f10ee206c08cc29",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-02.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-03",
+      "kind": "plate",
+      "title": "Robot holds filing cabinet while masked envelope steals data",
+      "path": "assets/reused/bantd-03.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "Robot holds filing cabinet while masked envelope steals data. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 136693,
+      "sha256": "bbdfd002907a1dc75a62a502888522ea3f3c8397ef5fe9b70e64111a3fc09f30",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-03.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-04",
+      "kind": "plate",
+      "title": "Blue diagram showing architect-solopreneur mindset and autonomous system workflows",
+      "path": "assets/reused/bantd-04.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "wide plate"
+      ],
+      "summary": "Blue diagram showing architect-solopreneur mindset and autonomous system workflows. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1408×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 321929,
+      "sha256": "3dd1c7e956a6d288509febe90577ca7a4c560f72b3d1514c46c76184020122a9",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-04.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-05",
+      "kind": "plate",
+      "title": "Complex blue technical diagram of edge gatekeeper and orchestration layers",
+      "path": "assets/reused/bantd-05.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "wide plate"
+      ],
+      "summary": "Complex blue technical diagram of edge gatekeeper and orchestration layers. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1408×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 243432,
+      "sha256": "6a61e2a0f1702de1e14408be042bd83efa6dc8a1b83dba2ad7d946ba353723a2",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-05.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-06",
+      "kind": "plate",
+      "title": "Three-layer isometric stack showing API, business logic, and data flow",
+      "path": "assets/reused/bantd-06.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "Three-layer isometric stack showing API, business logic, and data flow. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 154840,
+      "sha256": "c116bd5b5241f7de5beb4d0a17bc46ac3eb8a56e096c36e4b34e89d6a91008fe",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-06.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-07",
+      "kind": "plate",
+      "title": "Chain of four pillars illustrating durable orchestration principles and AI",
+      "path": "assets/reused/bantd-07.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "wide plate"
+      ],
+      "summary": "Chain of four pillars illustrating durable orchestration principles and AI. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1408×768.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 239728,
+      "sha256": "4ffb5f9e8a7cffa03220b5cab51f380e24ae8f165ee8a50f6bf697870da2fa2c",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-07.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-08",
+      "kind": "plate",
+      "title": "Diagram showing a critic agent managing proposed changes and architecture drift",
+      "path": "assets/reused/bantd-08.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "Diagram showing a critic agent managing proposed changes and architecture drift. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 257901,
+      "sha256": "cf5dd10c67f56741838b2271f0a8e3072d8db4177a0fe92560be96c7f01c5762",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-08.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-09",
+      "kind": "plate",
+      "title": "Staircase diagram depicting sequential security, complexity, and exception verification stages",
+      "path": "assets/reused/bantd-09.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "Staircase diagram depicting sequential security, complexity, and exception verification stages. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 182685,
+      "sha256": "c982ee5c395c3977a52da4a43f4a835e38d24bd6ccc35d36ba2104c72557997d",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-09.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-10",
+      "kind": "plate",
+      "title": "Open ledger recording authorized variances alongside a ticking time bomb metaphor",
+      "path": "assets/reused/bantd-10.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "Open ledger recording authorized variances alongside a ticking time bomb metaphor. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 157411,
+      "sha256": "84a5527e1407568405ba4c2b97a60d30a319455efbd32e4c0fc76eb7f17e167d",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-10.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-11",
+      "kind": "plate",
+      "title": "A central hub connects five governance modules in a diagram",
+      "path": "assets/reused/bantd-11.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "A central hub connects five governance modules in a diagram. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 150006,
+      "sha256": "15558170e106600db10b85f86ef033783d0da65693660489b28b4f37e848a133",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-11.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-12",
+      "kind": "plate",
+      "title": "Abundant production is filtered by limited oversight capacity into linear reading",
+      "path": "assets/reused/bantd-12.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "Abundant production is filtered by limited oversight capacity into linear reading. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 248243,
+      "sha256": "4e0c122cb63604178cbd1e598bf1526b64bd3aefbe9c4691357407bc43348e0d",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-12.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-13",
+      "kind": "plate",
+      "title": "A hiker traverses a path showing observability and durable orchestration concepts",
+      "path": "assets/reused/bantd-13.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "A hiker traverses a path showing observability and durable orchestration concepts. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 282046,
+      "sha256": "a8ec14634c7b99888fbad79e7f9d5910d4ed4482a8168868706856047d879293",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-13.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-14",
+      "kind": "plate",
+      "title": "An automated audit flow with circuit breakers ensures system resilience",
+      "path": "assets/reused/bantd-14.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "An automated audit flow with circuit breakers ensures system resilience. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 201278,
+      "sha256": "c3c37717cfffa12db62d8d5a648ab99e9fac0dc6d447441b6baa56b88eae03b4",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-14.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-15",
+      "kind": "plate",
+      "title": "A flowchart shows a four-week process for review, gates, and pricing",
+      "path": "assets/reused/bantd-15.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "square plate"
+      ],
+      "summary": "A flowchart shows a four-week process for review, gates, and pricing. Reused from Building AI-Native Teams; full-colour illustration or photograph, 896×1200.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 158245,
+      "sha256": "ba211cbe30b9c3ef9e236166bf546805bf213782e55e83852c07c2695cc315e2",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-15.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-16",
+      "kind": "plate",
+      "title": "A person climbs stairs labeled Solo to Multi-squad toward a flag",
+      "path": "assets/reused/bantd-16.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "A person climbs stairs labeled Solo to Multi-squad toward a flag. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 106669,
+      "sha256": "c2a75a77284e4665e3baae85ce6e114f777b9e80bfd25d6344a45379f92c7517",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-16.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-17",
+      "kind": "plate",
+      "title": "A woman with blueprints supervises robots building a brick wall",
+      "path": "assets/reused/bantd-17.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "A woman with blueprints supervises robots building a brick wall. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 254999,
+      "sha256": "2c7ef05d580651328b7d67c1d15629ff374afff42cf18c615a96a43ba96f185c",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-17.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-18",
+      "kind": "plate",
+      "title": "A man on a unicycle juggles balls while a robot holds a net",
+      "path": "assets/reused/bantd-18.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "A man on a unicycle juggles balls while a robot holds a net. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 198320,
+      "sha256": "ec365e099b5aae21d2a3816239f77d859ff3cea36182e0d66553bfd89fff27ce",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-18.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-19",
+      "kind": "plate",
+      "title": "A woman monitors AI teammates handling different software roles",
+      "path": "assets/reused/bantd-19.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "A woman monitors AI teammates handling different software roles. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 242019,
+      "sha256": "894934b68eb77b23eece1d862a5ed029205dceb2a5dc7d0c391961930680ca2c",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-19.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-20",
+      "kind": "plate",
+      "title": "An AI robot accidentally causes a server fire, alarming the developer",
+      "path": "assets/reused/bantd-20.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "An AI robot accidentally causes a server fire, alarming the developer. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 249389,
+      "sha256": "d0bd56e8b82a63a9fffe3620c68dac9108780156276762cb1f3f9519c7b8bb09",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-20.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-21",
+      "kind": "plate",
+      "title": "An AI chef serves tangled code spaghetti to a confused programmer",
+      "path": "assets/reused/bantd-21.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "An AI chef serves tangled code spaghetti to a confused programmer. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 245011,
+      "sha256": "f83de85dca5692151f368b8d873a032eadc4033c44b98bafc296bf2a25d74d81",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-21.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-bantd-22",
+      "kind": "plate",
+      "title": "A developer patches a leaking \"AI COST\" bucket to save money",
+      "path": "assets/reused/bantd-22.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "bantd",
+        "tall plate"
+      ],
+      "summary": "A developer patches a leaking \"AI COST\" bucket to save money. Reused from Building AI-Native Teams; full-colour illustration or photograph, 1280×1936.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 130023,
+      "sha256": "7fa66a9ceb0dde81b2ec814f50a0b217dbb7ae30d93e024540b67dfe0711a28c",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/bantd-22.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-dev-01",
+      "kind": "plate",
+      "title": "A man prays while a sad robot sits near a table",
+      "path": "assets/reused/dev-01.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "dev",
+        "wide plate"
+      ],
+      "summary": "A man prays while a sad robot sits near a table. Reused from The One Person Company Devotional; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 182305,
+      "sha256": "b16e11cdeed23ae53e9ee2df403373cb99196dc0e955e7861c247daea545b58f",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/dev-01.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-dev-02",
+      "kind": "plate",
+      "title": "A man leads three robots holding lanterns along a path",
+      "path": "assets/reused/dev-02.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "dev",
+        "wide plate"
+      ],
+      "summary": "A man leads three robots holding lanterns along a path. Reused from The One Person Company Devotional; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 188263,
+      "sha256": "9f4c07159bb9f3159ce34c1501b79c513522f1d96c1888bc495f34f84ce522d0",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/dev-02.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-dev-03",
+      "kind": "plate",
+      "title": "A man writes as a happy robot brings him tea",
+      "path": "assets/reused/dev-03.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "dev",
+        "wide plate"
+      ],
+      "summary": "A man writes as a happy robot brings him tea. Reused from The One Person Company Devotional; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 207998,
+      "sha256": "9bc887f68f1b452343d8caffe36280cac36937d3214ffbc151adde399dd8f01a",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/dev-03.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-dev-04",
+      "kind": "plate",
+      "title": "A man reaches for a backpack handed down by a giant hand",
+      "path": "assets/reused/dev-04.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "dev",
+        "wide plate"
+      ],
+      "summary": "A man reaches for a backpack handed down by a giant hand. Reused from The One Person Company Devotional; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 200344,
+      "sha256": "a50dd9972d1a3a474f026570e5efa7b81078b4bd1fde75ef13e295a1e31ed04a",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/dev-04.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-dev-05",
+      "kind": "plate",
+      "title": "Nighttime window view with stars and a crescent moon",
+      "path": "assets/reused/dev-05.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "dev",
+        "wide plate"
+      ],
+      "summary": "Nighttime window view with stars and a crescent moon. Reused from The One Person Company Devotional; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 183247,
+      "sha256": "5511243538c7c430009f4f850a5acd780a1284cf8b0dfddf8eb19b129e171993",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/dev-05.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-dev-06",
+      "kind": "plate",
+      "title": "A man and a robot tend to a potted plant together",
+      "path": "assets/reused/dev-06.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "dev",
+        "wide plate"
+      ],
+      "summary": "A man and a robot tend to a potted plant together. Reused from The One Person Company Devotional; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 201364,
+      "sha256": "ed5823705ab0ddcb4682044bb55d77355ebe3c3464e6c57d710795fee693e01f",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/dev-06.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-01",
+      "kind": "plate",
+      "title": "The cover of the book \"The One-Person Company\" by Sean Wong",
+      "path": "assets/reused/novel-01.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "tall plate"
+      ],
+      "summary": "The cover of the book \"The One-Person Company\" by Sean Wong. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 832×1176.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 44965,
+      "sha256": "8becc4eb6543b8b08aa5205ae742d9945d7db6456a0c85c9b3b481bd2da8ba17",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-01.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-02",
+      "kind": "plate",
+      "title": "A minimalist illustration of a sailboat on water beneath a sun",
+      "path": "assets/reused/novel-02.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "A minimalist illustration of a sailboat on water beneath a sun. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 1979×1019.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 11029,
+      "sha256": "1e29a7d6dc9ba1bec720eb1a9be4537989c1e222f60148f379005426e50d3c78",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-02.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-03",
+      "kind": "plate",
+      "title": "Timeline with seven dots showing the 2 a.m. incident and one fix per seal",
+      "path": "assets/reused/novel-03.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "Timeline with seven dots showing the 2 a.m. incident and one fix per seal. Reused from The One Person Company (the novel that teaches); limited-palette illustration, 2179×899.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 13034,
+      "sha256": "c73ede3165e09b0becefd923362cfc613e242217e08e76d0f0c25277a776b780",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-03.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-04",
+      "kind": "plate",
+      "title": "Graduation arc diagram with four circles from SOLO to SCHOOL connected by arrows",
+      "path": "assets/reused/novel-04.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "Graduation arc diagram with four circles from SOLO to SCHOOL connected by arrows. Reused from The One Person Company (the novel that teaches); limited-palette illustration, 1979×899.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 19263,
+      "sha256": "2752b9a77d330213f8cc8bfb75ed63d14f490e05372a38931e9762adb2789d30",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-04.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-05",
+      "kind": "plate",
+      "title": "Four seals of the One-Person Company diagram with central circle and four surrounding circles",
+      "path": "assets/reused/novel-05.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "square plate"
+      ],
+      "summary": "Four seals of the One-Person Company diagram with central circle and four surrounding circles. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 1380×1380.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 38881,
+      "sha256": "ba9c0eb61619c71ac0d3afa5c58a8c6b182997118bb2c196879a267a027c38e2",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-05.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-06",
+      "kind": "plate",
+      "title": "The Company Arc timeline with twelve numbered circles depicting the hero's journey stages",
+      "path": "assets/reused/novel-06.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "The Company Arc timeline with twelve numbered circles depicting the hero's journey stages. Reused from The One Person Company (the novel that teaches); limited-palette illustration, 2379×980.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 17655,
+      "sha256": "aa02ff1d3dc5abe0156c5929d10a05f13713b9f46f960286bdfec8a2bab16ecf",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-06.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-07",
+      "kind": "plate",
+      "title": "A five-step diagram showing a process from pasted text to action",
+      "path": "assets/reused/novel-07.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "A five-step diagram showing a process from pasted text to action. Reused from The One Person Company (the novel that teaches); limited-palette illustration, 2179×819.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 16447,
+      "sha256": "a16db966153fdbf6d77d453f81ff17d215e515271bd8ef389036057e45d58032",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-07.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-08",
+      "kind": "plate",
+      "title": "A circular diagram illustrating \"The Practitioner's Loop\" with six steps",
+      "path": "assets/reused/novel-08.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "square plate"
+      ],
+      "summary": "A circular diagram illustrating \"The Practitioner's Loop\" with six steps. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 1380×1380.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 17820,
+      "sha256": "e53950e5f3c8e7958fddd570a3b3ed1780cf8893b2eebabfad35f43175d58eee",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-08.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-09",
+      "kind": "plate",
+      "title": "A line graph titled \"The Review Capacity Curve — More Hours, Worse Judgement.\"",
+      "path": "assets/reused/novel-09.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "A line graph titled \"The Review Capacity Curve — More Hours, Worse Judgement.\". Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 1779×940.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 31641,
+      "sha256": "f1e2cb8f54b605d57414d2f4681c57f5c381ee774846fe0480ee86c77ee0d320",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-09.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-10",
+      "kind": "plate",
+      "title": "An organizational chart for \"The Digital Team\" with one role at the top and five below it",
+      "path": "assets/reused/novel-10.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "An organizational chart for \"The Digital Team\" with one role at the top and five below it. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 1979×1099.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 24523,
+      "sha256": "22d98f0d8fdb486e95ef1148a7028849efe0fccf5e1225b6685d4fa39ab30a9b",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-10.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-11",
+      "kind": "plate",
+      "title": "Queue diagram showing producer, worker, provider, and dead-letter flow",
+      "path": "assets/reused/novel-11.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "Queue diagram showing producer, worker, provider, and dead-letter flow. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 2179×899.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 13792,
+      "sha256": "a0a5e5a89f19604a47adade0871e709e9cda2ed0440f6a3b2e6e9b00324e6c89",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-11.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-novel-12",
+      "kind": "plate",
+      "title": "Memory cage diagram with document hash retrieval and quarantine mismatch path",
+      "path": "assets/reused/novel-12.png",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "novel",
+        "wide plate"
+      ],
+      "summary": "Memory cage diagram with document hash retrieval and quarantine mismatch path. Reused from The One Person Company (the novel that teaches); full-colour illustration or photograph, 2079×940.",
+      "source": "reused",
+      "medium": "image/png",
+      "bytes": 19746,
+      "sha256": "a1fe8ca1db0101fc8e6562ebd085e804dfd090db0836541de9023c0b3d9e62b1",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/novel-12.png",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-01",
+      "kind": "plate",
+      "title": "A man at a desk holding a pen as five robots queue up for their turn",
+      "path": "assets/reused/wb-01.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "A man at a desk holding a pen as five robots queue up for their turn. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 240036,
+      "sha256": "7e2f297cee9f3756c5d6a4c045ae32ee9b01644080adfe024c7853adad6458aa",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-01.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-02",
+      "kind": "plate",
+      "title": "A person timing three gray robots holding cards near a review budget hourglass",
+      "path": "assets/reused/wb-02.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "A person timing three gray robots holding cards near a review budget hourglass. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 183875,
+      "sha256": "a625a64295b79bed46f8a342ae316b2cfc0331c2e2f96e4d8480e120dc9457d4",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-02.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-03",
+      "kind": "plate",
+      "title": "A worker robot presents a brick to an inspector robot holding a stamp",
+      "path": "assets/reused/wb-03.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "A worker robot presents a brick to an inspector robot holding a stamp. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 257138,
+      "sha256": "0bcc21dd26d93f7ea01ad015474e14f67b90d93e15cf8fc7a1c678ba1b646296",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-03.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-04",
+      "kind": "plate",
+      "title": "An internet marketer catches outcome coins falling from a sales funnel into a piggy bank",
+      "path": "assets/reused/wb-04.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "An internet marketer catches outcome coins falling from a sales funnel into a piggy bank. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 162970,
+      "sha256": "8f8d015ce583d772a750dc21262015e4cebba4c91041e6f4c89fae463db3480d",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-04.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-05",
+      "kind": "plate",
+      "title": "A robot inspects threats like spam and phishing emails blocked by a security shield",
+      "path": "assets/reused/wb-05.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "A robot inspects threats like spam and phishing emails blocked by a security shield. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 191369,
+      "sha256": "8dc44ea15931faba4d573e43524be77a48a117cdac1f5d6acce5e88763f5a83a",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-05.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-06",
+      "kind": "plate",
+      "title": "A person maps out business paths for building, selling, and supporting a product",
+      "path": "assets/reused/wb-06.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "A person maps out business paths for building, selling, and supporting a product. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 189283,
+      "sha256": "ee83692d8fa8c79f9f09f1b16894181f71b08d370d8076a4f213f323ce4d88d1",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-06.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-07",
+      "kind": "plate",
+      "title": "A man places a flag on a grid of robots",
+      "path": "assets/reused/wb-07.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "A man places a flag on a grid of robots. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 250673,
+      "sha256": "da79de0b515ce6ae94d2c63b4204459f275e1472d93b0f3e817d89cdb0dfbd30",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-07.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reused-wb-08",
+      "kind": "plate",
+      "title": "People conduct an incident rehearsal with a robot and server rack",
+      "path": "assets/reused/wb-08.jpg",
+      "category": "comic",
+      "tags": [
+        "reused",
+        "plate",
+        "wb",
+        "wide plate"
+      ],
+      "summary": "People conduct an incident rehearsal with a robot and server rack. Reused from The One Person Company Companion Workbook; full-colour illustration or photograph, 1920×1280.",
+      "source": "reused",
+      "medium": "image/jpeg",
+      "bytes": 203548,
+      "sha256": "3ec7f9c171d85e60a8248ff02ac95995f4fdcd7bee368e09406635dc5690df89",
+      "licence": "CC BY-NC-SA 4.0 (author’s own earlier work)",
+      "url": "assets/reused/wb-08.jpg",
+      "in_library": true
+    },
+    {
+      "status": "present",
+      "id": "reference-implementation",
+      "kind": "app",
+      "title": "Lumen — reference implementation",
+      "path": "app/",
+      "category": "doc",
+      "tags": [
+        "typescript",
+        "node-22",
+        "fastify",
+        "postgres",
+        "reference-implementation"
+      ],
+      "summary": "84 TypeScript modules under app/src implementing the six practices: owned sentences, deterministic gates, the queue, the memory cage, the ledger, evals and cost. Built by the twelve-part tutorial series.",
+      "source": "uploaded",
+      "medium": "source",
+      "files": 84,
+      "lines": 21536,
+      "in_library": false
+    }
+  ]
+}

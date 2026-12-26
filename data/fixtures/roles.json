@@ -1,0 +1,60 @@
+{
+  "source": "sample data for The One-Person Company OS (ECOSYSTEM-SPEC §13.2)",
+  "generated_by": "app/db/seed.sql generator — fixtures and seed never drift",
+  "roles": [
+    {
+      "id": "rol-1",
+      "name": "Architect",
+      "kind": "human",
+      "job": "Owns outcomes, writes the spec, decides what ships.",
+      "autonomy_rope": "rope:service",
+      "fired_condition": "Human role — not dismissible.",
+      "created_at": "2026-02-09T01:02:00Z"
+    },
+    {
+      "id": "rol-2",
+      "name": "Builder",
+      "kind": "agent",
+      "job": "Smallest change that could pass the gate.",
+      "autonomy_rope": "rope:file",
+      "fired_condition": "Invents a package or component outside the brief.",
+      "created_at": "2026-02-16T03:40:00Z"
+    },
+    {
+      "id": "rol-3",
+      "name": "Critic",
+      "kind": "agent",
+      "job": "Breaks things, finds lies, demands evidence.",
+      "autonomy_rope": "rope:feature",
+      "fired_condition": "Agrees with its own work in three consecutive reviews.",
+      "created_at": "2026-03-02T05:15:00Z"
+    },
+    {
+      "id": "rol-4",
+      "name": "Gatekeeper",
+      "kind": "agent",
+      "job": "Runs the deterministic gate; blocks merges.",
+      "autonomy_rope": "rope:feature",
+      "fired_condition": "Gate bypassed once by a human under deadline pressure.",
+      "created_at": "2026-03-14T07:20:00Z"
+    },
+    {
+      "id": "rol-5",
+      "name": "Librarian",
+      "kind": "agent",
+      "job": "Keeps memory; retrieves hashed, approved documents.",
+      "autonomy_rope": "rope:file",
+      "fired_condition": "Invents a citation, or answers without one.",
+      "created_at": "2026-04-06T01:05:00Z"
+    },
+    {
+      "id": "rol-6",
+      "name": "Scribe",
+      "kind": "agent",
+      "job": "Writes the ledger; appends every decision.",
+      "autonomy_rope": "rope:feature",
+      "fired_condition": "Edits or deletes ledger history.",
+      "created_at": "2026-04-20T09:00:00Z"
+    }
+  ]
+}

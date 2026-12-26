@@ -1,0 +1,41 @@
+ticket,time,dish,minutes_to_ready,status
+OH-0001,2026-12-15T10:09:00Z,Roti Prata,5,queued
+OH-0002,2026-12-15T10:10:00Z,Carrot Cake,11,cooking
+OH-0003,2026-12-15T10:11:00Z,Popiah,5,collected
+OH-0004,2026-12-15T10:13:00Z,Carrot Cake,8,cooking
+OH-0005,2026-12-15T10:15:00Z,Chicken Rice,8,ready
+OH-0006,2026-12-15T10:19:00Z,Wanton Mee,10,ready
+OH-0007,2026-12-15T10:20:00Z,Char Kway Teow,9,collected
+OH-0008,2026-12-15T10:21:00Z,Nasi Lemak,9,ready
+OH-0009,2026-12-15T10:24:00Z,Wanton Mee,8,ready
+OH-0010,2026-12-15T10:25:00Z,Hokkien Mee,12,ready
+OH-0011,2026-12-15T10:27:00Z,Bak Kut Teh,13,collected
+OH-0012,2026-12-15T10:29:00Z,Carrot Cake,7,ready
+OH-0013,2026-12-15T10:31:00Z,Char Kway Teow,8,cooking
+OH-0014,2026-12-15T10:35:00Z,Bak Kut Teh,11,ready
+OH-0015,2026-12-15T10:36:00Z,Nasi Lemak,6,collected
+OH-0016,2026-12-15T10:38:00Z,Teh Peng,2,queued
+OH-0017,2026-12-15T10:41:00Z,Satay 10 Sticks,12,queued
+OH-0018,2026-12-15T10:41:00Z,Hokkien Mee,8,collected
+OH-0019,2026-12-15T10:44:00Z,Wanton Mee,12,queued
+OH-0020,2026-12-15T10:46:00Z,Bak Kut Teh,13,queued
+OH-0021,2026-12-15T10:49:00Z,Nasi Lemak,9,missed
+OH-0022,2026-12-15T10:50:00Z,Popiah,9,queued
+OH-0023,2026-12-15T10:53:00Z,Popiah,8,cooking
+OH-0024,2026-12-15T10:53:00Z,Teh Peng,6,missed
+OH-0025,2026-12-15T10:55:00Z,Hokkien Mee,11,missed
+OH-0026,2026-12-15T10:57:00Z,Hokkien Mee,12,ready
+OH-0027,2026-12-15T10:59:00Z,Laksa,13,cooking
+OH-0028,2026-12-15T11:02:00Z,Char Kway Teow,9,collected
+OH-0029,2026-12-15T11:03:00Z,Satay 10 Sticks,13,collected
+OH-0030,2026-12-15T11:06:00Z,Hokkien Mee,8,queued
+OH-0031,2026-12-15T11:09:00Z,Kaya Toast Set,5,ready
+OH-0032,2026-12-15T11:11:00Z,Mee Siam,8,cooking
+OH-0033,2026-12-15T11:13:00Z,Laksa,10,queued
+OH-0034,2026-12-15T11:13:00Z,Carrot Cake,10,ready
+OH-0035,2026-12-15T11:16:00Z,Chicken Rice,7,collected
+OH-0036,2026-12-15T11:17:00Z,Bak Kut Teh,14,cooking
+OH-0037,2026-12-15T11:20:00Z,Bak Kut Teh,15,cooking
+OH-0038,2026-12-15T11:22:00Z,Satay 10 Sticks,10,queued
+OH-0039,2026-12-15T11:23:00Z,Popiah,6,collected
+OH-0040,2026-12-15T11:25:00Z,Carrot Cake,11,ready

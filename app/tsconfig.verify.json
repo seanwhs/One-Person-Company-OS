@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/config.ts", "src/errors.ts", "src/logging.ts",
+    "src/db/index.ts", "src/db/schema.ts",
+    "src/server.ts", "src/cli.ts", "src/commands/*.ts",
+    "tests/*.test.ts"
+  ]
+}

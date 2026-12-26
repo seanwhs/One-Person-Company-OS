@@ -1,0 +1,149 @@
+{
+  "source": "sample data for The One-Person Company OS; statuses follow ECOSYSTEM-SPEC §5",
+  "work_items": [
+    {
+      "id": "wi-0001",
+      "lumen_key": "badge-component",
+      "title": "Render tier badge on the member profile",
+      "sentence_id": "sent-0002",
+      "role_id": "rol-6",
+      "size_lumens": 3,
+      "status": "done",
+      "created_at": "2026-11-04T03:00:00Z",
+      "claimed_at": "2026-11-04T03:20:00Z",
+      "finished_at": "2026-11-06T05:40:00Z"
+    },
+    {
+      "id": "wi-0002",
+      "lumen_key": "badge-a11y-contrast",
+      "title": "Badge contrast for dark mode + keyboard focus",
+      "sentence_id": "sent-0002",
+      "role_id": "rol-6",
+      "size_lumens": 2,
+      "status": "done",
+      "created_at": "2026-11-06T06:00:00Z",
+      "claimed_at": "2026-11-06T06:30:00Z",
+      "finished_at": "2026-11-07T02:10:00Z"
+    },
+    {
+      "id": "wi-0003",
+      "lumen_key": "email-engine-incidental",
+      "title": "Incidental email-engine rewrite (large diff)",
+      "sentence_id": "sent-0002",
+      "role_id": "rol-6",
+      "size_lumens": 6,
+      "status": "blocked",
+      "created_at": "2026-11-06T08:00:00Z",
+      "claimed_at": "2026-11-06T08:05:00Z",
+      "finished_at": null
+    },
+    {
+      "id": "wi-0004",
+      "lumen_key": "cake-discount-banner",
+      "title": "Remove the unowned discount line from the homepage",
+      "sentence_id": "sent-0001",
+      "role_id": "rol-1",
+      "size_lumens": 1,
+      "status": "done",
+      "created_at": "2026-06-30T09:00:00Z",
+      "claimed_at": "2026-06-30T09:10:00Z",
+      "finished_at": "2026-06-30T12:00:00Z"
+    },
+    {
+      "id": "wi-0005",
+      "lumen_key": "refund-settlement-id-check",
+      "title": "Refund flow: require settlement id before anything",
+      "sentence_id": "sent-0003",
+      "role_id": "rol-6",
+      "size_lumens": 4,
+      "status": "done",
+      "created_at": "2026-10-22T01:00:00Z",
+      "claimed_at": "2026-10-22T01:30:00Z",
+      "finished_at": "2026-10-28T07:00:00Z"
+    },
+    {
+      "id": "wi-0006",
+      "lumen_key": "idempotency-key-store",
+      "title": "Store dispatch results under the idempotency key",
+      "sentence_id": "sent-0005",
+      "role_id": "rol-6",
+      "size_lumens": 5,
+      "status": "done",
+      "created_at": "2026-11-22T02:00:00Z",
+      "claimed_at": "2026-11-22T02:10:00Z",
+      "finished_at": "2026-12-01T04:00:00Z"
+    },
+    {
+      "id": "wi-0007",
+      "lumen_key": "dlq-review-page",
+      "title": "Console page for reviewing the dead-letter shelf",
+      "sentence_id": "sent-0005",
+      "role_id": null,
+      "size_lumens": 4,
+      "status": "gated",
+      "created_at": "2026-12-03T01:00:00Z",
+      "claimed_at": "2026-12-03T01:20:00Z",
+      "finished_at": null
+    },
+    {
+      "id": "wi-0008",
+      "lumen_key": "citation-renderer",
+      "title": "Render doc hash + title under every answer",
+      "sentence_id": "sent-0006",
+      "role_id": "rol-6",
+      "size_lumens": 3,
+      "status": "running",
+      "created_at": "2026-12-07T01:00:00Z",
+      "claimed_at": "2026-12-07T01:15:00Z",
+      "finished_at": null
+    },
+    {
+      "id": "wi-0009",
+      "lumen_key": "red-button-denial-events",
+      "title": "Emit ledger events for every red-button refusal",
+      "sentence_id": "sent-0007",
+      "role_id": "rol-3",
+      "size_lumens": 2,
+      "status": "claimed",
+      "created_at": "2026-12-10T06:00:00Z",
+      "claimed_at": "2026-12-10T06:30:00Z",
+      "finished_at": null
+    },
+    {
+      "id": "wi-0010",
+      "lumen_key": "temple-itinerary-audit",
+      "title": "Re-audit Lantern Trails itineraries for pasted instructions",
+      "sentence_id": "sent-0004",
+      "role_id": null,
+      "size_lumens": 1,
+      "status": "queued",
+      "created_at": "2026-11-21T02:00:00Z",
+      "claimed_at": null,
+      "finished_at": null
+    },
+    {
+      "id": "wi-0011",
+      "lumen_key": "ledger-verify-verb",
+      "title": "Implement lumen ledger verify as a CLI verb",
+      "sentence_id": null,
+      "role_id": "rol-6",
+      "size_lumens": 2,
+      "status": "queued",
+      "created_at": "2026-12-12T03:00:00Z",
+      "claimed_at": null,
+      "finished_at": null
+    },
+    {
+      "id": "wi-0012",
+      "lumen_key": "friday-queue-drill",
+      "title": "Friday rehearsal: break the queue on purpose, watch it hold",
+      "sentence_id": "sent-0005",
+      "role_id": "rol-4",
+      "size_lumens": 3,
+      "status": "failed",
+      "created_at": "2026-12-11T01:00:00Z",
+      "claimed_at": "2026-12-11T01:10:00Z",
+      "finished_at": "2026-12-11T02:00:00Z"
+    }
+  ]
+}

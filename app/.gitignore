@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Spec §6: the lockfile is not required (every dependency version is
+# pinned exactly in package.json); keep whatever npm writes local
+package-lock.json
+
+# Local environment and scratch — a real secret must never reach the repo
+.env
+.env.local
+*.local
+
+# Logs and database dumps
+*.log
+pgdata/
+*.sql.gz
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/

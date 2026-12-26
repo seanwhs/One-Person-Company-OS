@@ -1,0 +1,79 @@
+{
+  "source": "sample data for The One-Person Company OS (ECOSYSTEM-SPEC §3, red-button rule)",
+  "red_buttons": [
+    "tool:email:send",
+    "tool:db:delete",
+    "tool:stripe:charge"
+  ],
+  "tools": [
+    {
+      "id": "tl-0001",
+      "key": "tool:read:code",
+      "display_name": "Read repository files",
+      "risk": "low",
+      "adapter": "tools/fs.ts",
+      "red_button": false,
+      "agents_may_not": []
+    },
+    {
+      "id": "tl-0002",
+      "key": "tool:diff:write",
+      "display_name": "Write a proposed diff",
+      "risk": "low",
+      "adapter": "tools/diff.ts",
+      "red_button": false,
+      "agents_may_not": []
+    },
+    {
+      "id": "tl-0003",
+      "key": "tool:tests:run",
+      "display_name": "Run the test suite",
+      "risk": "low",
+      "adapter": "tools/tests.ts",
+      "red_button": false,
+      "agents_may_not": []
+    },
+    {
+      "id": "tl-0004",
+      "key": "tool:http:get",
+      "display_name": "Fetch an approved URL",
+      "risk": "medium",
+      "adapter": "tools/http.ts",
+      "red_button": false,
+      "agents_may_not": []
+    },
+    {
+      "id": "tl-0005",
+      "key": "tool:email:send",
+      "display_name": "Send an email to a customer",
+      "risk": "red_button",
+      "adapter": "tools/notify.ts",
+      "red_button": true,
+      "agents_may_not": [
+        "any agent at any rope level"
+      ]
+    },
+    {
+      "id": "tl-0006",
+      "key": "tool:db:delete",
+      "display_name": "Delete rows from production data",
+      "risk": "red_button",
+      "adapter": "tools/db-admin.ts",
+      "red_button": true,
+      "agents_may_not": [
+        "any agent at any rope level"
+      ]
+    },
+    {
+      "id": "tl-0007",
+      "key": "tool:stripe:charge",
+      "display_name": "Charge a card",
+      "risk": "red_button",
+      "adapter": "tools/payments.ts",
+      "red_button": true,
+      "agents_may_not": [
+        "any agent at any rope level"
+      ]
+    }
+  ]
+}

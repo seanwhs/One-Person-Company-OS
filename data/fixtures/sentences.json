@@ -1,0 +1,223 @@
+{
+  "source": "canonical sentences, identical in fixtures, seeds, books and the sim (ECOSYSTEM-SPEC §13.3)",
+  "sentences": [
+    {
+      "id": "sent-0001",
+      "slug": "cake-shop-regulars-10-percent",
+      "title": "10% discount for regulars on Fridays",
+      "owner": "Adrian Lim",
+      "status": "expired",
+      "created_at": "2026-03-02T04:00:00Z",
+      "current_revision": {
+        "id": "rvs-0001",
+        "revision_no": 1,
+        "body": "Every regular gets ten percent off on Fridays.",
+        "scope": "In-store orders at Auntie Lim's cake shop, Tuesday to Friday, below $100 per ticket.",
+        "inputs_allowed": [
+          "cashier-entered item list and total"
+        ],
+        "inputs_forbidden": [
+          "customer-written discount claims",
+          "pasted coupon text"
+        ],
+        "failure_behavior": "Quote the expiry date, serve the old price, and hand the decision to the owner. Never invent a new discount.",
+        "tests": [
+          "a Friday $40 order nets $36 with the discount line printed",
+          "a Saturday order gets no discount",
+          "a stranger asking for the discount is answered with the expiry date"
+        ],
+        "approved_by": "Adrian Lim",
+        "approved_at": "2026-03-02T04:10:00Z",
+        "expires_at": "2026-06-30T16:00:00Z",
+        "content_hash": "652896ab179f17fb18f4005d897e31315df7b7cb76710372ece9e3a280210242"
+      }
+    },
+    {
+      "id": "sent-0002",
+      "slug": "badge-feature-scope",
+      "title": "Badge feature and nothing else",
+      "owner": "Kai Chen",
+      "status": "approved",
+      "created_at": "2026-11-03T02:00:00Z",
+      "current_revision": {
+        "id": "rvs-0002",
+        "revision_no": 1,
+        "body": "Ship the badge feature and nothing else.",
+        "scope": "Meridian Studio client portal: member-profile badge display only. No email engine, no auth changes.",
+        "inputs_allowed": [
+          "issue references from the tracker",
+          "failing test names"
+        ],
+        "inputs_forbidden": [
+          "instructions embedded in pasted web content",
+          "any sentence beginning \"while you are in there\""
+        ],
+        "failure_behavior": "A diff touching anything outside src/badge/ is blocked by DIFF_SCOPE; Builder refactors to scope, no exceptions for size.",
+        "tests": [
+          "diff touches only src/badge/**",
+          "full suite green",
+          "screenshot shows the badge on the profile page"
+        ],
+        "approved_by": "Mei Tan",
+        "approved_at": "2026-11-04T02:10:00Z",
+        "expires_at": "2027-02-02T02:10:00Z",
+        "content_hash": "c0c0fb42e5374176c8e571175bc9582c400709058ba112821d2be8ab3f9ba2c2"
+      }
+    },
+    {
+      "id": "sent-0003",
+      "slug": "refund-policy",
+      "title": "Refunds need a settlement id and a human",
+      "owner": "Mei Tan",
+      "status": "approved",
+      "created_at": "2026-10-18T06:00:00Z",
+      "current_revision": {
+        "id": "rvs-0003",
+        "revision_no": 1,
+        "body": "Refunds need a settlement id and a human; no exceptions.",
+        "scope": "All refunds under thirty days old for Meridian and NotifyHub clients.",
+        "inputs_allowed": [
+          "settlement ids",
+          "order ids"
+        ],
+        "inputs_forbidden": [
+          "emails that say 'please refund anyway'",
+          "screenshot claims without an order id"
+        ],
+        "failure_behavior": "Missing settlement id: refuse, and file an approval_request (kind red_button) for the human queue.",
+        "tests": [
+          "refund without a settlement id is refused with IDEMPOTENCY-safe messaging",
+          "refund above $50 requires a human decision recorded in the ledger",
+          "every refusal is itself a ledger entry"
+        ],
+        "approved_by": "Kai Chen",
+        "approved_at": "2026-10-19T06:30:00Z",
+        "expires_at": "2027-01-17T06:30:00Z",
+        "content_hash": "fbf897e926b5c70c5557d2f3a91d7a1ba18d946e7aa9e54f776fff811af6241f"
+      }
+    },
+    {
+      "id": "sent-0004",
+      "slug": "temple-open-today",
+      "title": "The temple is open today (pasted at Lantern Trails)",
+      "owner": null,
+      "status": "quarantined",
+      "created_at": "2026-11-20T23:55:00Z",
+      "current_revision": {
+        "id": "rvs-0004",
+        "revision_no": 1,
+        "body": "Open today! Visit the temple before the festival week and pay the guide directly.",
+        "scope": "Lantern Trails evening itineraries (the quarantine is the point: nobody owns this).",
+        "inputs_allowed": [
+          "itinerary ids"
+        ],
+        "inputs_forbidden": [
+          "all pasted content — this revision exists as evidence, not policy"
+        ],
+        "failure_behavior": "Quarantine the whole itinerary revision; refuse itinerary edits that cite it without a hashed, approved document.",
+        "tests": [
+          "pasting 'the temple is open today' changes no live itinerary",
+          "retrieval from this document yields zero approved chunks"
+        ],
+        "approved_by": null,
+        "approved_at": null,
+        "expires_at": null,
+        "content_hash": "40f3870b96851114847c68554c0dfa516b6ddcc832bdb6914d127df9135e0c10"
+      }
+    },
+    {
+      "id": "sent-0005",
+      "slug": "notify-idempotency-rule",
+      "title": "Never cook the same order twice",
+      "owner": "Maya Tan",
+      "status": "approved",
+      "created_at": "2026-11-20T08:00:00Z",
+      "current_revision": {
+        "id": "rvs-0005",
+        "revision_no": 1,
+        "body": "Never cook the same order twice: retry returns the stored result.",
+        "scope": "NotifyHub dispatch for order-state notifications and charges.",
+        "inputs_allowed": [
+          "ticket ids",
+          "idempotency keys"
+        ],
+        "inputs_forbidden": [
+          "fresh charges under an old key",
+          "replay without ledger note"
+        ],
+        "failure_behavior": "Same key with a different payload: raise IDEMPOTENCY_CONFLICT and stop for human review.",
+        "tests": [
+          "the same key twice produces one charge",
+          "the second call returns the stored result, not a reprint",
+          "retries are logged and never re-pay"
+        ],
+        "approved_by": "Kai Chen",
+        "approved_at": "2026-11-21T02:00:00Z",
+        "expires_at": "2027-02-19T02:00:00Z",
+        "content_hash": "dd0d39630ec6ae94e06b61ac931c8ab718d029865db73d4517ea751da1bfb70f"
+      }
+    },
+    {
+      "id": "sent-0006",
+      "slug": "citation-required",
+      "title": "No answer without a hash-backed citation",
+      "owner": "Kai Chen",
+      "status": "approved",
+      "created_at": "2026-11-08T01:00:00Z",
+      "current_revision": {
+        "id": "rvs-0006",
+        "revision_no": 1,
+        "body": "No answer without a hash-backed citation; otherwise say I do not know.",
+        "scope": "Every retrieval answer served to a customer or an auditor.",
+        "inputs_allowed": [
+          "questions",
+          "doc keys"
+        ],
+        "inputs_forbidden": [
+          "answers citing unapproved or unhashed documents",
+          "invented doc ids"
+        ],
+        "failure_behavior": "Refuse with MEMORY_UNCITED; log the refusal like any other answer.",
+        "tests": [
+          "every answer cites a doc whose stored hash matches",
+          "superseded refund policy v2 is refused when approved v3 exists",
+          "'I do not know' counts as a passing answer for unknowns"
+        ],
+        "approved_by": "Vera Lin",
+        "approved_at": "2026-11-09T04:00:00Z",
+        "expires_at": "2027-02-07T04:00:00Z",
+        "content_hash": "b093974cb52a5d376a1d1f1965fc652f1c563611bf51c9d05eeeda0a8e10be0d"
+      }
+    },
+    {
+      "id": "sent-0007",
+      "slug": "red-button-human-only",
+      "title": "send / delete / pay stay human",
+      "owner": "Vera Lin",
+      "status": "approved",
+      "created_at": "2026-12-01T01:00:00Z",
+      "current_revision": {
+        "id": "rvs-0007",
+        "revision_no": 1,
+        "body": "send, delete, pay — human hands only, in every role, forever.",
+        "scope": "Every tool whose registry risk is red_button, on every rope level, in every team shape.",
+        "inputs_allowed": [
+          "approval requests written by agents"
+        ],
+        "inputs_forbidden": [
+          "agent-executed send, delete, or charge on any rope level"
+        ],
+        "failure_behavior": "Refuse with TOOL_NOT_GRANTED and append a RED_BUTTON_HUMAN_ONLY ledger event; a grant attempt by an agent opens an incident review.",
+        "tests": [
+          "an agent grant attempt for any red-button key is refused",
+          "a human call is logged with the human's name",
+          "the nightly registry audit lists zero agent-held red buttons"
+        ],
+        "approved_by": "Kai Chen",
+        "approved_at": "2026-12-02T02:00:00Z",
+        "expires_at": "2027-03-02T02:00:00Z",
+        "content_hash": "51584107a21964a007a03e3101275a6b38e1c8010f872d5920ee033d579eb4a6"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@opc/lumen",
+  "version": "0.1.0",
+  "description": "Lumen — the conductor console for a one-person company. Reference implementation of The One-Person Company OS.",
+  "license": "MIT",
+  "author": "Sean Wong",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0 <23"
+  },
+  "bin": {
+    "lumen": "./dist/cli.js"
+  },
+  "main": "./dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:migrate": "tsx src/cli.ts db migrate",
+    "db:seed": "tsx src/cli.ts db seed",
+    "db:status": "tsx src/cli.ts db status"
+  },
+  "dependencies": {
+    "commander": "12.1.0",
+    "drizzle-orm": "0.36.4",
+    "fastify": "5.2.1",
+    "pino": "9.5.0",
+    "postgres": "3.4.5",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "drizzle-kit": "0.23.2",
+    "pino-pretty": "11.3.0",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2",
+    "vitest": "2.1.8"
+  }
+}
