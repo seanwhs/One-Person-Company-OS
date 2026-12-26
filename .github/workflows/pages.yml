@@ -59,7 +59,7 @@ jobs:
           test -f dist/.nojekyll
           test -f dist/content/manifest.json
           grep -q "base: './'" vite.config.ts
-          grep -q "HashRouter" src/App.tsx
+          grep -q "<HashRouter>" src/main.tsx
 
       # The Pages action expects the site folder as `path`; it rejects the job if the
       # artifact name is not exactly this one.
