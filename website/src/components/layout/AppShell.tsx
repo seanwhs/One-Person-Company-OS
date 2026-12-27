@@ -7,7 +7,7 @@ import { Meter } from '@/components/ui/tabs';
 import { NAV } from '@/types/contracts';
 import { cn } from '@/lib/cn';
 import { completionSummary, useProgress } from '@/lib/progress';
-import { currentTheme, setTheme } from '@/lib/theme';
+import { toggleTheme, useTheme } from '@/lib/theme';
 
 const ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   '/': Home,
@@ -30,7 +30,7 @@ export function AppShell({ onOpenSearch, children }: ShellProps) {
   const location = useLocation();
   const progress = useProgress();
   const summary = completionSummary(progress);
-  const theme = currentTheme();
+  const theme = useTheme();
 
   React.useEffect(() => setMobileNav(false), [location.pathname]);
 
@@ -111,7 +111,7 @@ export function AppShell({ onOpenSearch, children }: ShellProps) {
               variant="ghost"
               size="icon"
               aria-label={theme === 'dark' ? 'Switch to light Shophouse theme' : 'Switch to dark Shophouse theme'}
-              onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
+              onClick={toggleTheme}
             >
               {theme === 'dark' ? <Sun /> : <Moon />}
             </Button>
